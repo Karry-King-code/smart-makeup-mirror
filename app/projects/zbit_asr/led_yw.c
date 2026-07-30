@@ -49,6 +49,7 @@ typedef struct {
     uint8_t color_index;
     uint8_t brightness_level;
     int brightness_val;
+    bool music_beat_mode;        /* 音乐律动模式 */
 } led_handle_t;
 
 typedef enum {
@@ -62,6 +63,29 @@ volatile bool time_set_flag = false;
 static led_handle_t led_handle = {0};
 
 int led_tick = 0;
+
+/* 音乐律动专用：直接控制 GPIO 而不走 PWM */
+static void music_set_blue(int on)
+{
+    if (on) { GPIOASET = BIT(4); } else { GPIOACLR = BIT(4); }
+}
+static void music_set_green(int on)
+{
+    if (on) { GPIOASET = BIT(7); } else { GPIOACLR = BIT(7); }
+}
+static void music_init(void)
+{
+    GPIOAFEN &= ~BIT(4);
+    GPIOAFEN &= ~BIT(7);
+    GPIOADE  |=  BIT(4);
+    GPIOADE  |=  BIT(7);
+    GPIOADIR &= ~BIT(4);
+    GPIOADIR &= ~BIT(7);
+    GPIOADRV |=  BIT(4);
+    GPIOADRV |=  BIT(7);
+    music_set_blue(0);
+    music_set_green(0);
+}
 
 static int duty_half(int val)
 {
@@ -133,6 +157,7 @@ static int led_yw_off(led_handle_t *handle)
         return 1;
     }
     handle->on = false;
+    handle->music_beat_mode = false;
     return led_update(handle);
 }
 
@@ -355,12 +380,19 @@ int led_ctrl(uint16_t cmd)
         led_warn_flash(&led_handle, 2);
         break;
 
+    case 21:  /* "音乐律动" → 进入律动循环 */
+        led_handle.music_beat_mode = true;
+        led_handle.on = true;
+        led_tick = 0;
+        music_init();
+        break;
+
     case 19:  /* 取消定时 */
         led_clear_timer();
         led_warn_flash(&led_handle, 1);
         break;
 
-    /* 暂不实现：0=小小(疑似) 20=音乐模式 21=音乐律动
+    /* 暂不实现：0=小小(疑似) 20=音乐模式
      * 25=红色 27=绿色 28=紫色 29=青色
      */
     default:
@@ -403,6 +435,29 @@ void led_loop(void)
                 led_yw_off(&led_handle);
                 led_tick = 0;
             }
+        }
+    }
+
+    /* 音乐律动循环 (3秒一轮)
+     *   [0~500ms]   蓝亮 绿灭
+     *   [500~1000]  蓝灭 绿亮
+     *   [1000~3000] 蓝绿同时闪4次 (亮250ms / 灭250ms)
+     */
+    if (led_handle.music_beat_mode && led_handle.on) {
+        u32 phase = led_tick % 3000;
+        if (phase < 500) {
+            music_set_blue(1);  music_set_green(0);
+        } else if (phase < 1000) {
+            music_set_blue(0);  music_set_green(1);
+        } else {
+            u32 sub = (phase - 1000) / 500;
+            u32 sub_phase = (phase - 1000) % 500;
+            if (sub_phase < 250) {
+                music_set_blue(1);  music_set_green(1);
+            } else {
+                music_set_blue(0);  music_set_green(0);
+            }
+            (void)sub;
         }
     }
 }
