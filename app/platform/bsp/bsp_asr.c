@@ -201,6 +201,10 @@ void asr_sdadc_process(u8 *ptr, u32 samples, int ch_mode)
 
     int16_t top=-1,prob;
     kws_classify(&top,&prob);
+    /* 调试：无论是否识别都打印 */
+    if(top >= 0) {
+        my_printf("DBG: top=%d, prob=%d, thr=%d\n", top, prob, WW_TRG_MODE[top]);
+    }
     if((top>=0) && (prob >= WW_TRG_MODE[top]))
     {
         my_printf("Cmd:%d\nOutput: %s (%d)\n", top, kw_string2[top], prob);
