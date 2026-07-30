@@ -266,55 +266,73 @@ int led_ctrl(uint16_t cmd)
 {
     int retval = 0;
 
-    /* 442 库 kw_string2[] 索引：
-     * 0开灯 4回来了 → ON
-     * 1关灯 2瓜灯 3光灯 5出去了 6睡觉了 → OFF
-     * 7改变颜色 8变颜色 9换颜色 → CYCLE
-     * 10亮一点 11暗一点 → 调光
-     * 12暖色光 13白色光 14自然光 → 直接切色
-     * 15中等亮度 16定时十分钟 17定时三十分钟
-     * 18最大亮度 19最小亮度 20取消定时
+    /* 466 库 kw_string2[] 索引 (35条)：
+     * 0=小小(忽略) 1=开灯 2=打开电灯 3=打开小夜灯 4=回来了
+     * 5=关灯 6=关闭电灯 7=关闭小夜灯 8=出去了 9=睡觉了
+     * 10=变颜色 11=换颜色
+     * 12=最大亮度 13=最小亮度 14=中等亮度
+     * 15=设置定时 16=定时十分钟 17=定时半小时 18=定时一小时 19=取消定时
+     * 20=音乐模式 21=音乐律动 22=七彩变色 23=呼吸变色
+     * 24=白色 25=红色 26=蓝色 27=绿色 28=紫色 29=青色 30=黄色
+     * 31=亮一点 32=暗一点 33=瓜灯 34=光灯
      */
     switch (cmd) {
-    case 0:   /* 开灯 */
+    case 1:   /* 开灯 */
+    case 2:   /* 打开电灯 */
+    case 3:   /* 打开小夜灯 */
     case 4:   /* 回来了 */
         retval = led_yw_on(&led_handle);
         break;
 
-    case 1:   /* 关灯 */
-    case 2:   /* 瓜灯 */
-    case 3:   /* 光灯 */
-    case 5:   /* 出去了 */
-    case 6:   /* 睡觉了 */
+    case 5:   /* 关灯 */
+    case 6:   /* 关闭电灯 */
+    case 7:   /* 关闭小夜灯 */
+    case 8:   /* 出去了 */
+    case 9:   /* 睡觉了 */
+    case 33:  /* 瓜灯 */
+    case 34:  /* 光灯 */
         retval = led_yw_off(&led_handle);
         led_clear_timer();
         break;
 
-    case 7:   /* 改变颜色 */
-    case 8:   /* 变颜色 */
-    case 9:   /* 换颜色 */
+    case 10:  /* 变颜色 */
+    case 11:  /* 换颜色 */
+    case 22:  /* 七彩变色 */
+    case 23:  /* 呼吸变色 */
         retval = led_change_color(&led_handle);
         break;
 
-    case 10:  /* 亮一点 */
+    case 31:  /* 亮一点 */
         retval = led_inc_bright(&led_handle);
         break;
-    case 11:  /* 暗一点 */
+    case 32:  /* 暗一点 */
         retval = led_dec_bright(&led_handle);
         break;
 
-    case 12:  /* 暖色光 = 蓝灯 */
-        retval = led_set_color(&led_handle, COLOR_WARM);
-        break;
-    case 13:  /* 白色光 = 绿灯 */
+    case 24:  /* 白色 = 冷色 */
         retval = led_set_color(&led_handle, COLOR_COOL);
         break;
-    case 14:  /* 自然光 = 蓝+绿 */
-        retval = led_set_color(&led_handle, COLOR_NATURAL);
+    case 26:  /* 蓝色 = 暖色 */
+    case 30:  /* 黄色 = 暖色 */
+        retval = led_set_color(&led_handle, COLOR_WARM);
+        break;
+    case 14:  /* 中等亮度 = 3档 */
+        retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_3);
         break;
 
-    case 15:  /* 中等亮度 = 3档 */
-        retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_3);
+    case 12:  /* 最大亮度 = 5档 */
+        if (led_handle.on && led_handle.brightness_level >= BRIGHTNESS_LEVEL_5) {
+            led_limit_flash(&led_handle);
+        } else {
+            retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_5);
+        }
+        break;
+    case 13:  /* 最小亮度 = 1档 */
+        if (led_handle.on && led_handle.brightness_level <= BRIGHTNESS_LEVEL_1) {
+            led_limit_flash(&led_handle);
+        } else {
+            retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_1);
+        }
         break;
 
     case 16:  /* 定时十分钟 */
@@ -323,33 +341,28 @@ int led_ctrl(uint16_t cmd)
         led_tick = 0;
         led_warn_flash(&led_handle, 1);
         break;
-    case 17:  /* 定时三十分钟 */
+    case 17:  /* 定时半小时 */
+        led_status = LED_TIMER_30MIN;
+        time_set_flag = true;
+        led_tick = 0;
+        led_warn_flash(&led_handle, 2);
+        break;
+    case 18:  /* 定时一小时 (复用30分钟定时器) */
+    case 15:  /* 设置定时 (复用30分钟定时器) */
         led_status = LED_TIMER_30MIN;
         time_set_flag = true;
         led_tick = 0;
         led_warn_flash(&led_handle, 2);
         break;
 
-    case 18:  /* 最大亮度 = 5档 */
-        if (led_handle.on && led_handle.brightness_level >= BRIGHTNESS_LEVEL_5) {
-            led_limit_flash(&led_handle);
-        } else {
-            retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_5);
-        }
-        break;
-    case 19:  /* 最小亮度 = 1档 */
-        if (led_handle.on && led_handle.brightness_level <= BRIGHTNESS_LEVEL_1) {
-            led_limit_flash(&led_handle);
-        } else {
-            retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_1);
-        }
-        break;
-
-    case 20:  /* 取消定时 */
+    case 19:  /* 取消定时 */
         led_clear_timer();
         led_warn_flash(&led_handle, 1);
         break;
 
+    /* 暂不实现：0=小小(疑似) 20=音乐模式 21=音乐律动
+     * 25=红色 27=绿色 28=紫色 29=青色
+     */
     default:
         break;
     }
