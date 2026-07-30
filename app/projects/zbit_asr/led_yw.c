@@ -415,27 +415,31 @@ void led_loop(void)
         }
     }
 
-/* 音乐律动 (不走GPIO，走PWM占空比控制，避免模式冲突) */
+/* 音乐律动 (使用 delay_ms 精确时序) */
 if (led_handle.music_beat_mode && led_handle.on) {
-    u32 phase = music_tick % 3000;
     int v = led_handle.brightness_val;
-    if (phase < 500) {
+    /* 蓝亮 0.5s */
+    set_timer_pwm_duty(BLUE_CH, v);
+    set_timer_pwm_duty(GREEN_CH, 0);
+    delay_ms(500);
+    if (!led_handle.music_beat_mode) { goto music_exit; }
+    /* 绿亮 0.5s */
+    set_timer_pwm_duty(BLUE_CH, 0);
+    set_timer_pwm_duty(GREEN_CH, v);
+    delay_ms(500);
+    if (!led_handle.music_beat_mode) { goto music_exit; }
+    /* 双闪 4次 */
+    for (int mi = 0; mi < 4; mi++) {
         set_timer_pwm_duty(BLUE_CH, v);
-        set_timer_pwm_duty(GREEN_CH, 0);
-    } else if (phase < 1000) {
-        set_timer_pwm_duty(BLUE_CH, 0);
         set_timer_pwm_duty(GREEN_CH, v);
-    } else {
-        u32 sub_phase = (phase - 1000) % 500;
-        if (sub_phase < 250) {
-            set_timer_pwm_duty(BLUE_CH, v);
-            set_timer_pwm_duty(GREEN_CH, v);
-        } else {
-            set_timer_pwm_duty(BLUE_CH, 0);
-            set_timer_pwm_duty(GREEN_CH, 0);
-        }
+        delay_ms(250);
+        if (!led_handle.music_beat_mode) { goto music_exit; }
+        set_timer_pwm_duty(BLUE_CH, 0);
+        set_timer_pwm_duty(GREEN_CH, 0);
+        delay_ms(250);
+        if (!led_handle.music_beat_mode) { goto music_exit; }
     }
-    music_tick++;
+    music_exit:;
 }
 }
 
