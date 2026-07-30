@@ -63,29 +63,7 @@ volatile bool time_set_flag = false;
 static led_handle_t led_handle = {0};
 
 int led_tick = 0;
-
-/* 音乐律动专用：直接控制 GPIO 而不走 PWM */
-static void music_set_blue(int on)
-{
-    if (on) { GPIOASET = BIT(4); } else { GPIOACLR = BIT(4); }
-}
-static void music_set_green(int on)
-{
-    if (on) { GPIOASET = BIT(7); } else { GPIOACLR = BIT(7); }
-}
-static void music_init(void)
-{
-    GPIOAFEN &= ~BIT(4);
-    GPIOAFEN &= ~BIT(7);
-    GPIOADE  |=  BIT(4);
-    GPIOADE  |=  BIT(7);
-    GPIOADIR &= ~BIT(4);
-    GPIOADIR &= ~BIT(7);
-    GPIOADRV |=  BIT(4);
-    GPIOADRV |=  BIT(7);
-    music_set_blue(0);
-    music_set_green(0);
-}
+static u32 music_tick = 0;         /* 音乐律动独立计时 */
 
 static int duty_half(int val)
 {
@@ -383,8 +361,7 @@ int led_ctrl(uint16_t cmd)
     case 21:  /* "音乐律动" → 进入律动循环 */
         led_handle.music_beat_mode = true;
         led_handle.on = true;
-        led_tick = 0;
-        music_init();
+        music_tick = 0;              /* 独立计时清零 */
         break;
 
     case 19:  /* 取消定时 */
@@ -438,28 +415,28 @@ void led_loop(void)
         }
     }
 
-    /* 音乐律动循环 (3秒一轮)
-     *   [0~500ms]   蓝亮 绿灭
-     *   [500~1000]  蓝灭 绿亮
-     *   [1000~3000] 蓝绿同时闪4次 (亮250ms / 灭250ms)
-     */
-    if (led_handle.music_beat_mode && led_handle.on) {
-        u32 phase = led_tick % 3000;
-        if (phase < 500) {
-            music_set_blue(1);  music_set_green(0);
-        } else if (phase < 1000) {
-            music_set_blue(0);  music_set_green(1);
+/* 音乐律动 (不走GPIO，走PWM占空比控制，避免模式冲突) */
+if (led_handle.music_beat_mode && led_handle.on) {
+    u32 phase = music_tick % 3000;
+    int v = led_handle.brightness_val;
+    if (phase < 500) {
+        set_timer_pwm_duty(BLUE_CH, v);
+        set_timer_pwm_duty(GREEN_CH, 0);
+    } else if (phase < 1000) {
+        set_timer_pwm_duty(BLUE_CH, 0);
+        set_timer_pwm_duty(GREEN_CH, v);
+    } else {
+        u32 sub_phase = (phase - 1000) % 500;
+        if (sub_phase < 250) {
+            set_timer_pwm_duty(BLUE_CH, v);
+            set_timer_pwm_duty(GREEN_CH, v);
         } else {
-            u32 sub = (phase - 1000) / 500;
-            u32 sub_phase = (phase - 1000) % 500;
-            if (sub_phase < 250) {
-                music_set_blue(1);  music_set_green(1);
-            } else {
-                music_set_blue(0);  music_set_green(0);
-            }
-            (void)sub;
+            set_timer_pwm_duty(BLUE_CH, 0);
+            set_timer_pwm_duty(GREEN_CH, 0);
         }
     }
+    music_tick++;
+}
 }
 
 // TEMP_DISABLED_FOR_DEBUG: key control functions
