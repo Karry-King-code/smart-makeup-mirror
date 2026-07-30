@@ -361,7 +361,7 @@ int led_ctrl(uint16_t cmd)
     case 21:  /* "音乐律动" → 进入律动循环 */
         led_handle.music_beat_mode = true;
         led_handle.on = true;
-        music_tick = 0;              /* 音乐律动启动 */
+        music_tick = led_tick;              /* 记录起始毫秒 */
         break;
 
     case 19:  /* 取消定时 */
@@ -415,31 +415,25 @@ void led_loop(void)
         }
     }
 
-/* 音乐律动 (使用 delay_ms 精确时序) */
+/* 音乐律动 --- 非阻塞状态机 (每 led_loop 调用一次, 每步1ms) */
 if (led_handle.music_beat_mode && led_handle.on) {
+    u32 elapsed = led_tick - music_tick;
+    u32 phase = elapsed % 3000;
     int v = led_handle.brightness_val;
-    int mi;
-    while (led_handle.music_beat_mode && led_handle.on) {
-        /* 蓝亮 0.5s */
+    if (phase < 500) {           /* 0~500ms: 蓝亮 */
         set_timer_pwm_duty(BLUE_CH, v);
         set_timer_pwm_duty(GREEN_CH, 0);
-        delay_ms(500);
-        if (!led_handle.music_beat_mode || !led_handle.on) { break; }
-        /* 绿亮 0.5s */
+    } else if (phase < 1000) {   /* 500~1000ms: 绿亮 */
         set_timer_pwm_duty(BLUE_CH, 0);
         set_timer_pwm_duty(GREEN_CH, v);
-        delay_ms(500);
-        if (!led_handle.music_beat_mode || !led_handle.on) { break; }
-        /* 双闪 4次 */
-        for (mi = 0; mi < 4; mi++) {
+    } else {                     /* 1000~3000ms: 双闪 */
+        u32 sub = (phase - 1000) % 500;
+        if (sub < 250) {
             set_timer_pwm_duty(BLUE_CH, v);
             set_timer_pwm_duty(GREEN_CH, v);
-            delay_ms(250);
-            if (!led_handle.music_beat_mode || !led_handle.on) { break; }
+        } else {
             set_timer_pwm_duty(BLUE_CH, 0);
             set_timer_pwm_duty(GREEN_CH, 0);
-            delay_ms(250);
-            if (!led_handle.music_beat_mode || !led_handle.on) { break; }
         }
     }
 }
