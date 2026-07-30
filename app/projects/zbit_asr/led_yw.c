@@ -418,28 +418,31 @@ void led_loop(void)
 /* 音乐律动 (使用 delay_ms 精确时序) */
 if (led_handle.music_beat_mode && led_handle.on) {
     int v = led_handle.brightness_val;
-    /* 蓝亮 0.5s */
-    set_timer_pwm_duty(BLUE_CH, v);
-    set_timer_pwm_duty(GREEN_CH, 0);
-    delay_ms(500);
-    if (!led_handle.music_beat_mode) { goto music_exit; }
-    /* 绿亮 0.5s */
-    set_timer_pwm_duty(BLUE_CH, 0);
-    set_timer_pwm_duty(GREEN_CH, v);
-    delay_ms(500);
-    if (!led_handle.music_beat_mode) { goto music_exit; }
-    /* 双闪 4次 */
-    for (int mi = 0; mi < 4; mi++) {
+    int mi;
+    while (1) {
+        /* 蓝亮 0.5s */
         set_timer_pwm_duty(BLUE_CH, v);
-        set_timer_pwm_duty(GREEN_CH, v);
-        delay_ms(250);
-        if (!led_handle.music_beat_mode) { goto music_exit; }
-        set_timer_pwm_duty(BLUE_CH, 0);
         set_timer_pwm_duty(GREEN_CH, 0);
-        delay_ms(250);
-        if (!led_handle.music_beat_mode) { goto music_exit; }
+        delay_ms(500);
+        if (!led_handle.music_beat_mode) { break; }
+        /* 绿亮 0.5s */
+        set_timer_pwm_duty(BLUE_CH, 0);
+        set_timer_pwm_duty(GREEN_CH, v);
+        delay_ms(500);
+        if (!led_handle.music_beat_mode) { break; }
+        /* 双闪 4次 (亮250ms灭250ms) */
+        for (mi = 0; mi < 4; mi++) {
+            set_timer_pwm_duty(BLUE_CH, v);
+            set_timer_pwm_duty(GREEN_CH, v);
+            delay_ms(250);
+            if (!led_handle.music_beat_mode) { break; }
+            set_timer_pwm_duty(BLUE_CH, 0);
+            set_timer_pwm_duty(GREEN_CH, 0);
+            delay_ms(250);
+            if (!led_handle.music_beat_mode) { break; }
+        }
+        if (!led_handle.music_beat_mode) { break; }
     }
-    music_exit:;
 }
 }
 
