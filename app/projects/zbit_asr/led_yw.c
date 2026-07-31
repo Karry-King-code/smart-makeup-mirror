@@ -63,7 +63,7 @@ volatile bool time_set_flag = false;
 static led_handle_t led_handle = {0};
 
 int led_tick = 0;
-static u32 music_tick = 0;         /* 音乐律动独立计时 */
+static u16 beat_step = 0;          /* 音乐律动步进计数（led_loop 每调用一次推进一步） */
 
 static int duty_half(int val)
 {
@@ -279,6 +279,12 @@ int led_ctrl(uint16_t cmd)
      * 24=白色 25=红色 26=蓝色 27=绿色 28=紫色 29=青色 30=黄色
      * 31=亮一点 32=暗一点 33=瓜灯 34=光灯
      */
+    /* 任何非"音乐律动"命令都先退出律动模式（关灯/开灯/调色等立即生效，
+     * 不需要新增中断——KWS 命令本身就在 SDADC 回调里即时分发） */
+    if (cmd != 21) {
+        led_handle.music_beat_mode = false;
+    }
+
     switch (cmd) {
     case 1:   /* 开灯 */
     case 2:   /* 打开电灯 */
@@ -358,10 +364,10 @@ int led_ctrl(uint16_t cmd)
         led_warn_flash(&led_handle, 2);
         break;
 
-    case 21:  /* "音乐律动" → 进入律动循环 */
+    case 21:  /* "音乐律动" → 进入律动模式 */
         led_handle.music_beat_mode = true;
         led_handle.on = true;
-        music_tick = led_tick;              /* 记录起始毫秒 */
+        beat_step = 0;                      /* 从头开始：先蓝灯 */
         break;
 
     case 19:  /* 取消定时 */
@@ -415,28 +421,32 @@ void led_loop(void)
         }
     }
 
-/* 音乐律动 --- 非阻塞状态机 (每 led_loop 调用一次, 每步1ms) */
-if (led_handle.music_beat_mode && led_handle.on) {
-    u32 elapsed = led_tick - music_tick;
-    u32 phase = elapsed % 3000;
-    int v = led_handle.brightness_val;
-    if (phase < 500) {           /* 0~500ms: 蓝亮 */
-        set_timer_pwm_duty(BLUE_CH, v);
-        set_timer_pwm_duty(GREEN_CH, 0);
-    } else if (phase < 1000) {   /* 500~1000ms: 绿亮 */
-        set_timer_pwm_duty(BLUE_CH, 0);
-        set_timer_pwm_duty(GREEN_CH, v);
-    } else {                     /* 1000~3000ms: 双闪 */
-        u32 sub = (phase - 1000) % 500;
-        if (sub < 250) {
+    /* 音乐律动：非阻塞步进状态机。
+     * led_loop 由 asr_sdadc_process 以 SDADC 帧率(~24~48ms)周期调用，每次推进一步。
+     * 注意：不能用 led_tick 做时间基准——它被 time_set_flag 门控，非定时状态下冻结，
+     * 会导致相位永远停在 0（蓝灯常亮不动的 bug 根因）。
+     * 64 步一个循环：0~11 蓝亮 → 12~23 绿亮 → 24~63 双闪（约 1.5~3 秒一轮） */
+    if (led_handle.music_beat_mode && led_handle.on) {
+        int v = led_handle.brightness_val;      /* 沿用当前亮度档位 */
+        u16 phase = beat_step % 64;
+        if (phase < 12) {                       /* 蓝亮 */
             set_timer_pwm_duty(BLUE_CH, v);
-            set_timer_pwm_duty(GREEN_CH, v);
-        } else {
-            set_timer_pwm_duty(BLUE_CH, 0);
             set_timer_pwm_duty(GREEN_CH, 0);
+        } else if (phase < 24) {                /* 绿亮 */
+            set_timer_pwm_duty(BLUE_CH, 0);
+            set_timer_pwm_duty(GREEN_CH, v);
+        } else {                                /* 双闪：5步亮 / 5步灭 */
+            u16 sub = (phase - 24) % 10;
+            if (sub < 5) {
+                set_timer_pwm_duty(BLUE_CH, v);
+                set_timer_pwm_duty(GREEN_CH, v);
+            } else {
+                set_timer_pwm_duty(BLUE_CH, 0);
+                set_timer_pwm_duty(GREEN_CH, 0);
+            }
         }
+        beat_step++;
     }
-}
 }
 
 // TEMP_DISABLED_FOR_DEBUG: key control functions
