@@ -21,8 +21,8 @@
 #define RED_LED_ON_LEVEL        1
 
 /* 帧周期约48ms(SDADC回调频率),以下参数以帧数计 */
-#define WAKE_HELLO_WIN_FRAMES   42      /* "你好"→"小镜" 组合窗口 ~2s */
-#define WAKE_XJ2_WIN_FRAMES     42      /* "小镜"+"小镜" 组合窗口 ~2s */
+#define WAKE_HELLO_WIN_FRAMES   63      /* "你好"→"小镜" 组合窗口 ~3s */
+#define WAKE_XJ2_WIN_FRAMES     63      /* "小镜"+"小镜" 组合窗口 ~3s */
 #define WAKE_HOLD_FRAMES        208     /* 唤醒保持 10s */
 #define WAKE_FLASH_HALF_FRAMES  4       /* 闪烁半周期 ~200ms */
 

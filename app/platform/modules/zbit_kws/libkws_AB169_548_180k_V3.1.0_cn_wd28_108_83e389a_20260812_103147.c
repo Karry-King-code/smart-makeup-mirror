@@ -37,8 +37,8 @@ const char kw_string2[28][30] = {
 const int16_t NUM_WW=27;
 const int32_t WAKE_STEPS = 32767;
 const int16_t WW_TRG_MODE[] = {
-1804,
-1442,
+1500,
+800,
 715,
 1368,
 1379,
