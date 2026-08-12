@@ -111,7 +111,8 @@ static int led_update(led_handle_t *handle)
     return 0;
 }
 
-/* 开灯默认：白光(绿通道) + 最大亮度(5档=100%) */
+/* 上电首次开灯默认：白光(绿通道) + 最大亮度(5档=100%)。
+ * 之后开灯恢复关灯前状态(颜色+亮度)，不重置 */
 static void led_apply_poweron_default(led_handle_t *handle)
 {
     handle->color_index = COLOR_COOL;
@@ -124,7 +125,8 @@ static int led_yw_on(led_handle_t *handle)
     if (handle == NULL) {
         return 1;
     }
-    led_apply_poweron_default(handle);
+    /* 开灯恢复关灯前状态: led_yw_off 只清 on 标志,颜色/亮度保留在
+     * handle 中; 上电首次的状态由 led_ctrl_init 预设(白光+100%) */
     handle->on = true;
     return led_update(handle);
 }
@@ -300,7 +302,7 @@ int led_ctrl(uint16_t cmd)
     case 8:   /* 白色灯光 */
     case 9:   /* 打开白光 */
         if (!led_handle.on) {
-            led_yw_on(&led_handle);          /* 灭灯: 等同"打开灯光"(白光+100%) */
+            led_yw_on(&led_handle);          /* 灭灯: 先开灯(恢复上次亮度)再切色 */
         }
         retval = led_set_color(&led_handle, COLOR_COOL);   /* 切白光=绿通道,亮度不变 */
         break;
@@ -309,7 +311,7 @@ int led_ctrl(uint16_t cmd)
     case 11:  /* 黄色灯光 */
     case 12:  /* 打开黄光 */
         if (!led_handle.on) {
-            led_yw_on(&led_handle);          /* 灭灯: 先开灯(白光+100%)再切色 */
+            led_yw_on(&led_handle);          /* 灭灯: 先开灯(恢复上次亮度)再切色 */
         }
         retval = led_set_color(&led_handle, COLOR_WARM);   /* 切黄光=蓝通道,亮度不变 */
         break;
@@ -318,7 +320,7 @@ int led_ctrl(uint16_t cmd)
     case 14:  /* 中性光 */
     case 15:  /* 打开中性光 */
         if (!led_handle.on) {
-            led_yw_on(&led_handle);          /* 灭灯: 先开灯(白光+100%)再切色 */
+            led_yw_on(&led_handle);          /* 灭灯: 先开灯(恢复上次亮度)再切色 */
         }
         retval = led_set_color(&led_handle, COLOR_NATURAL); /* 切中性光=蓝绿,亮度不变 */
         break;
