@@ -33,9 +33,11 @@ static void red_led_write(bool on)
 
 static void red_led_init(void)
 {
-    GPIOAFEN &= ~RED_LED_IO_MASK;    /* 关闭功能复用 */
-    GPIOADE  &= ~RED_LED_IO_MASK;    /* 关闭模拟输入 */
-    GPIOADIR |= RED_LED_IO_MASK;     /* 推挽输出 */
+    /* 本芯片寄存器语义: GPIOADE=数字功能使能(须置1),
+     * GPIOADIR: 1=输入, 0=输出; GPIOAFEN=外设功能复用(纯GPIO须清零) */
+    GPIOAFEN &= ~RED_LED_IO_MASK;    /* 关闭外设功能复用 */
+    GPIOADE  |= RED_LED_IO_MASK;     /* 使能数字功能 */
+    GPIOADIR &= ~RED_LED_IO_MASK;    /* 方向=输出 */
     red_led_write(false);            /* 初始灭 */
 }
 
@@ -100,8 +102,13 @@ bool wake_ctrl_process(int16_t top)
         return false;                /* 唤醒词不执行命令 */
     }
 
-    /* 命令词 (3-27): 仅唤醒状态可执行 */
-    return (wake_state == WAKE_ON);
+    /* 命令词 (3-27): 仅唤醒状态可执行; 唤醒状态下每识别到一条
+     * 指令都刷新10秒计时,连续10秒无任何词才退出唤醒 */
+    if (wake_state == WAKE_ON) {
+        state_cnt = 0;
+        return true;
+    }
+    return false;
 }
 
 void wake_ctrl_loop(void)

@@ -17,8 +17,8 @@
 #define RED_LED_IO_MASK         (BIT(IO_PA10 - 1) | BIT(IO_PA11 - 1))
 
 /* 红灯点亮极性：0=低电平点亮(灌电流), 1=高电平点亮(拉电流)
- * 第一版默认低电平点亮，烧录实测灯不亮时翻转此宏即可 */
-#define RED_LED_ON_LEVEL        0
+ * 2026-08-12 实测低电平不亮,已翻转为高电平点亮 */
+#define RED_LED_ON_LEVEL        1
 
 /* 帧周期约48ms(SDADC回调频率),以下参数以帧数计 */
 #define WAKE_HELLO_WIN_FRAMES   42      /* "你好"→"小镜" 组合窗口 ~2s */

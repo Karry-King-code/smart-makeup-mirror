@@ -2249,156 +2249,156 @@ LOAD Output\obj\projects\zbit_asr\wake_ctrl.o
                 0x00000000100030a0       0x50 Output\obj\projects\zbit_asr\wake_ctrl.o
                 0x00000000100030a0                wake_ctrl_init
  .text.wake_ctrl_process
-                0x00000000100030f0       0x92 Output\obj\projects\zbit_asr\wake_ctrl.o
+                0x00000000100030f0       0x98 Output\obj\projects\zbit_asr\wake_ctrl.o
                 0x00000000100030f0                wake_ctrl_process
  .text.wake_ctrl_loop
-                0x0000000010003182       0xa2 Output\obj\projects\zbit_asr\wake_ctrl.o
-                0x0000000010003182                wake_ctrl_loop
+                0x0000000010003188       0xa2 Output\obj\projects\zbit_asr\wake_ctrl.o
+                0x0000000010003188                wake_ctrl_loop
  .text.pll0_vco_band_trimming
-                0x0000000010003224       0x5a ..\..\platform\libs\libplatform.a(audio.o)
-                0x0000000010003224                pll0_vco_band_trimming
+                0x000000001000322a       0x5a ..\..\platform\libs\libplatform.a(audio.o)
+                0x000000001000322a                pll0_vco_band_trimming
  .text.adpll_init
-                0x000000001000327e      0x11a ..\..\platform\libs\libplatform.a(audio.o)
-                0x000000001000327e                adpll_init
- .text.audio    0x0000000010003398      0x404 ..\..\platform\libs\libplatform.a(audio.o)
-                0x0000000010003398                sdadc_analog_mic_start
-                0x0000000010003668                sdadc_analog_mic_exit
-                0x0000000010003744                pwroff_mic_bias_on
+                0x0000000010003284      0x11a ..\..\platform\libs\libplatform.a(audio.o)
+                0x0000000010003284                adpll_init
+ .text.audio    0x000000001000339e      0x404 ..\..\platform\libs\libplatform.a(audio.o)
+                0x000000001000339e                sdadc_analog_mic_start
+                0x000000001000366e                sdadc_analog_mic_exit
+                0x000000001000374a                pwroff_mic_bias_on
  .text.dac_cb_init
-                0x000000001000379c       0x20 ..\..\platform\libs\libplatform.a(dac.o)
-                0x000000001000379c                dac_cb_init
- .text.dac      0x00000000100037bc      0x422 ..\..\platform\libs\libplatform.a(dac.o)
-                0x00000000100037bc                dac_set_dvol
-                0x00000000100037d4                dac_spr_set
-                0x0000000010003830                dac_io_map
-                0x0000000010003930                dac_fade_out
-                0x0000000010003a02                dac_fade_in
-                0x0000000010003b42                dac_fade_dig_out
-                0x0000000010003b8c                dac_fade_dig_in
-                0x0000000010003bd6                mp3_autotune_play_set
+                0x00000000100037a2       0x20 ..\..\platform\libs\libplatform.a(dac.o)
+                0x00000000100037a2                dac_cb_init
+ .text.dac      0x00000000100037c2      0x422 ..\..\platform\libs\libplatform.a(dac.o)
+                0x00000000100037c2                dac_set_dvol
+                0x00000000100037da                dac_spr_set
+                0x0000000010003836                dac_io_map
+                0x0000000010003936                dac_fade_out
+                0x0000000010003a08                dac_fade_in
+                0x0000000010003b48                dac_fade_dig_out
+                0x0000000010003b92                dac_fade_dig_in
+                0x0000000010003bdc                mp3_autotune_play_set
  .text.dac_power_on
-                0x0000000010003bde       0xc8 ..\..\platform\libs\libplatform.a(dac.o)
-                0x0000000010003bde                dac_power_on
- .text.sdadc    0x0000000010003ca6      0x1e6 ..\..\platform\libs\libplatform.a(sdadc.o)
-                0x0000000010003ca6                sdadc_spr_set
-                0x0000000010003ca8                sdadc_init
-                0x0000000010003d82                sdadc_fix_lowtemperature
-                0x0000000010003da0                sdadc_start
-                0x0000000010003e22                sdadc_exit
+                0x0000000010003be4       0xc8 ..\..\platform\libs\libplatform.a(dac.o)
+                0x0000000010003be4                dac_power_on
+ .text.sdadc    0x0000000010003cac      0x1e6 ..\..\platform\libs\libplatform.a(sdadc.o)
+                0x0000000010003cac                sdadc_spr_set
+                0x0000000010003cae                sdadc_init
+                0x0000000010003d88                sdadc_fix_lowtemperature
+                0x0000000010003da6                sdadc_start
+                0x0000000010003e28                sdadc_exit
  .text.sdadc_var_init
-                0x0000000010003e8c       0x32 ..\..\platform\libs\libplatform.a(sdadc.o)
-                0x0000000010003e8c                sdadc_var_init
+                0x0000000010003e92       0x32 ..\..\platform\libs\libplatform.a(sdadc.o)
+                0x0000000010003e92                sdadc_var_init
  .text.cm_next_freepage
-                0x0000000010003ebe       0x34 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003ec4       0x34 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_loadpage
-                0x0000000010003ef2       0x10 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003ef8       0x10 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_movepage
-                0x0000000010003f02       0x3c ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003f08       0x3c ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_release
-                0x0000000010003f3e       0x5e ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003f44       0x5e ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_write_cfgpage
-                0x0000000010003f9c       0x68 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003fa2       0x68 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_check_loadpage
-                0x0000000010004004       0x82 ..\..\platform\libs\libplatform.a(cm.o)
+                0x000000001000400a       0x82 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_check_page
-                0x0000000010004086       0x6c ..\..\platform\libs\libplatform.a(cm.o)
- .text.cm_sync  0x00000000100040f2       0x1a ..\..\platform\libs\libplatform.a(cm.o)
-                0x00000000100040f2                cm_sync
- .text.cm_read  0x000000001000410c       0x28 ..\..\platform\libs\libplatform.a(cm.o)
-                0x000000001000410c                cm_read
+                0x000000001000408c       0x6c ..\..\platform\libs\libplatform.a(cm.o)
+ .text.cm_sync  0x00000000100040f8       0x1a ..\..\platform\libs\libplatform.a(cm.o)
+                0x00000000100040f8                cm_sync
+ .text.cm_read  0x0000000010004112       0x28 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010004112                cm_read
  .text.cm_write
-                0x0000000010004134       0x32 ..\..\platform\libs\libplatform.a(cm.o)
-                0x0000000010004134                cm_write
- .text.cm_init  0x0000000010004166      0x1b0 ..\..\platform\libs\libplatform.a(cm.o)
-                0x0000000010004166                cm_init
+                0x000000001000413a       0x32 ..\..\platform\libs\libplatform.a(cm.o)
+                0x000000001000413a                cm_write
+ .text.cm_init  0x000000001000416c      0x1b0 ..\..\platform\libs\libplatform.a(cm.o)
+                0x000000001000416c                cm_init
  .text.os_spiflash_read
-                0x0000000010004316       0x16 ..\..\platform\libs\libplatform.a(os_flash.o)
-                0x0000000010004316                os_spiflash_read
+                0x000000001000431c       0x16 ..\..\platform\libs\libplatform.a(os_flash.o)
+                0x000000001000431c                os_spiflash_read
  .text.xcfg_init
-                0x000000001000432c       0x48 ..\..\platform\libs\libplatform.a(xcfg.o)
-                0x000000001000432c                xcfg_init
+                0x0000000010004332       0x48 ..\..\platform\libs\libplatform.a(xcfg.o)
+                0x0000000010004332                xcfg_init
  .text.sys_set_tmr_enable
-                0x0000000010004374        0x8 ..\..\platform\libs\libplatform.a(main.o)
-                0x0000000010004374                sys_set_tmr_enable
+                0x000000001000437a        0x8 ..\..\platform\libs\libplatform.a(main.o)
+                0x000000001000437a                sys_set_tmr_enable
  .text.platform_main
-                0x000000001000437c      0x168 ..\..\platform\libs\libplatform.a(main.o)
-                0x000000001000437c                platform_main
+                0x0000000010004382      0x168 ..\..\platform\libs\libplatform.a(main.o)
+                0x0000000010004382                platform_main
  .text.gpio_cfg_init
-                0x00000000100044e4       0x36 ..\..\platform\libs\libplatform.a(gpio.o)
-                0x00000000100044e4                gpio_cfg_init
+                0x00000000100044ea       0x36 ..\..\platform\libs\libplatform.a(gpio.o)
+                0x00000000100044ea                gpio_cfg_init
  .text.bsp.key.init
-                0x000000001000451a       0x62 ..\..\platform\libs\libplatform.a(key.o)
-                0x000000001000451a                key_var_init
+                0x0000000010004520       0x62 ..\..\platform\libs\libplatform.a(key.o)
+                0x0000000010004520                key_var_init
  .text.vddio_voltage_configure
-                0x000000001000457c       0x5a ..\..\platform\libs\libplatform.a(pmu.o)
-                0x000000001000457c                vddio_voltage_configure
+                0x0000000010004582       0x5a ..\..\platform\libs\libplatform.a(pmu.o)
+                0x0000000010004582                vddio_voltage_configure
  .text.lvd_level_set
-                0x00000000100045d6       0x10 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x00000000100045d6                lvd_level_set
+                0x00000000100045dc       0x10 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x00000000100045dc                lvd_level_set
  .text.pmu_voltage_configure
-                0x00000000100045e6       0x60 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x00000000100045e6                pmu_voltage_configure
+                0x00000000100045ec       0x60 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x00000000100045ec                pmu_voltage_configure
  .text.pmu_init
-                0x0000000010004646       0x18 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x0000000010004646                pmu_init
+                0x000000001000464c       0x18 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x000000001000464c                pmu_init
  .text.pmu_setclk_precfg
-                0x000000001000465e       0x32 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x000000001000465e                pmu_setclk_precfg
- .text.saradc   0x0000000010004690       0xa0 ..\..\platform\libs\libplatform.a(saradc.o)
-                0x0000000010004690                saradc_init
-                0x00000000100046ea                saradc_exit
-                0x000000001000472a                saradc_baud_set
+                0x0000000010004664       0x32 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x0000000010004664                pmu_setclk_precfg
+ .text.saradc   0x0000000010004696       0xa0 ..\..\platform\libs\libplatform.a(saradc.o)
+                0x0000000010004696                saradc_init
+                0x00000000100046f0                saradc_exit
+                0x0000000010004730                saradc_baud_set
  .text.debug_set
-                0x0000000010004730        0x8 ..\..\platform\libs\libplatform.a(debug.o)
-                0x0000000010004730                debug_set
+                0x0000000010004736        0x8 ..\..\platform\libs\libplatform.a(debug.o)
+                0x0000000010004736                debug_set
  .text.timer0_init
-                0x0000000010004738       0x4e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x0000000010004738                timer0_init
+                0x000000001000473e       0x4e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x000000001000473e                timer0_init
  .text.soft_irq_init
-                0x0000000010004786       0x2c ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x0000000010004786                soft_irq_init
+                0x000000001000478c       0x2c ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x000000001000478c                soft_irq_init
  .text.sdadc_irq_init
-                0x00000000100047b2       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x00000000100047b2                sdadc_irq_init
+                0x00000000100047b8       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x00000000100047b8                sdadc_irq_init
  .text.tmr2pwm_irq_init
-                0x00000000100047e0       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x00000000100047e0                tmr2pwm_irq_init
+                0x00000000100047e6       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x00000000100047e6                tmr2pwm_irq_init
  .text.wdt_irq_init
-                0x000000001000480e       0x32 ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x000000001000480e                wdt_irq_init
+                0x0000000010004814       0x32 ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x0000000010004814                wdt_irq_init
  .text.bsp.sys.init
-                0x0000000010004840       0x3e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x0000000010004840                lvd_irq_init
+                0x0000000010004846       0x3e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x0000000010004846                lvd_irq_init
  .text.lock_init
-                0x000000001000487e       0x10 ..\..\platform\libs\libplatform.a(lock.o)
-                0x000000001000487e                lock_init
+                0x0000000010004884       0x10 ..\..\platform\libs\libplatform.a(lock.o)
+                0x0000000010004884                lock_init
  .text.udivmoddi4
-                0x000000001000488e       0x96 ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004894       0x96 ..\..\platform\libs\libplatform.a(sys.o)
  .text.sys_rst_init
-                0x0000000010004924       0x1c ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004924                sys_rst_init
+                0x000000001000492a       0x1c ..\..\platform\libs\libplatform.a(sys.o)
+                0x000000001000492a                sys_rst_init
  .text.sys_rst_dump
-                0x0000000010004940       0x86 ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004940                sys_rst_dump
+                0x0000000010004946       0x86 ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004946                sys_rst_dump
  .text.sys_get_rc2m_clkhz
-                0x00000000100049c6      0x114 ..\..\platform\libs\libplatform.a(sys.o)
-                0x00000000100049c6                sys_get_rc2m_clkhz
+                0x00000000100049cc      0x114 ..\..\platform\libs\libplatform.a(sys.o)
+                0x00000000100049cc                sys_get_rc2m_clkhz
  .text.rc2m_clk_nhz_get
-                0x0000000010004ada       0x10 ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004ada                rc2m_clk_nhz_get
+                0x0000000010004ae0       0x10 ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004ae0                rc2m_clk_nhz_get
  .text.__udivdi3
-                0x0000000010004aea        0x6 ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004aea                __udivdi3
+                0x0000000010004af0        0x6 ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004af0                __udivdi3
  .text.sys_get_rand_key
-                0x0000000010004af0       0x76 ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004af0                sys_get_rand_key
- .text.sys_clk  0x0000000010004b66       0xec ..\..\platform\libs\libplatform.a(sys_clk.o)
-                0x0000000010004b66                get_sysclk_nhz
-                0x0000000010004b94                get_cur_sysclk
-                0x0000000010004b9c                get_sd_rate
-                0x0000000010004ba0                set_sd_baud
-                0x0000000010004bfc                sysclk_update_baud
- *fill*         0x0000000010004c52      0x1ae 
+                0x0000000010004af6       0x76 ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004af6                sys_get_rand_key
+ .text.sys_clk  0x0000000010004b6c       0xec ..\..\platform\libs\libplatform.a(sys_clk.o)
+                0x0000000010004b6c                get_sysclk_nhz
+                0x0000000010004b9a                get_cur_sysclk
+                0x0000000010004ba2                get_sd_rate
+                0x0000000010004ba6                set_sd_baud
+                0x0000000010004c02                sysclk_update_baud
+ *fill*         0x0000000010004c58      0x1a8 
  .text.set_sys_clk_do
                 0x0000000010004e00      0x1f2 ..\..\platform\libs\libplatform.a(sys_clk.o)
                 0x0000000010004e00                set_sys_clk_do
