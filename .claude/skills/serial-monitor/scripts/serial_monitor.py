@@ -443,7 +443,11 @@ def read_serial(
                 except pyserial.SerialException as exc:
                     raise RuntimeError(f"串口读取失败: {exc}") from exc
 
-                text = data.decode("utf-8", errors="ignore")
+                # 编码兼容：优先 UTF-8；解码失败（如嵌入式固件输出 GBK 中文）时回退 GBK
+                try:
+                    text = data.decode("utf-8")
+                except UnicodeDecodeError:
+                    text = data.decode("gbk", errors="replace")
                 for char in text:
                     if char == "\r":
                         continue
