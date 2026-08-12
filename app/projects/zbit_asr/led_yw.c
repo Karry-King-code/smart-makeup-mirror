@@ -269,6 +269,77 @@ int led_ctrl(uint16_t cmd)
 {
     int retval = 0;
 
+    /* 548 库 kw_string2[] 索引 (28条)：
+     * 0=你好(唤醒词) 1=小镜(唤醒词) 2=小镜小镜(唤醒词)
+     * 3=我回来了 4=打开灯光 5=我出去了 6=关闭灯光
+     * 7=白光灯 8=白色灯光 9=打开白光
+     * 10=黄光灯 11=黄色灯光 12=打开黄光
+     * 13=中性灯 14=中性光 15=打开中性光
+     * 16=暗一点 17=调暗一点 18=亮一点 19=调亮一点
+     * 20=最大亮度 21=灯光最亮 22=最小亮度 23=灯光最暗
+     * 24=睡觉模式 25=睡眠模式 26=定时模式 27=开始定时
+     */
+    /* 本轮仅实现以下 6 组功能；其余词条识别到但暂不动作（default 忽略），
+     * 后续按用户要求逐步添加 */
+
+    switch (cmd) {
+    case 3:   /* 我回来了 */
+    case 4:   /* 打开灯光 */
+        retval = led_yw_on(&led_handle);
+        break;
+
+    case 5:   /* 我出去了 */
+    case 6:   /* 关闭灯光 */
+        retval = led_yw_off(&led_handle);
+        led_clear_timer();
+        break;
+
+    case 16:  /* 暗一点 */
+    case 17:  /* 调暗一点 */
+        retval = led_dec_bright(&led_handle);
+        break;
+
+    case 18:  /* 亮一点 */
+    case 19:  /* 调亮一点 */
+        retval = led_inc_bright(&led_handle);
+        break;
+
+    case 20:  /* 最大亮度 */
+    case 21:  /* 灯光最亮（与最大亮度相同效果） */
+        if (led_handle.on && led_handle.brightness_level >= BRIGHTNESS_LEVEL_5) {
+            led_limit_flash(&led_handle);
+        } else {
+            retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_5);
+        }
+        break;
+    case 22:  /* 最小亮度 */
+    case 23:  /* 灯光最暗（与最小亮度相同效果） */
+        if (led_handle.on && led_handle.brightness_level <= BRIGHTNESS_LEVEL_1) {
+            led_limit_flash(&led_handle);
+        } else {
+            retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_1);
+        }
+        break;
+
+    /* 唤醒词(0/1/2)、白光(7/8/9)、黄光(10/11/12)、中性光(13/14/15)、
+     * 睡眠(24/25)、定时(26/27)：本轮识别到但不动作，后续逐步添加 */
+    default:
+        break;
+    }
+
+    return retval;
+}
+
+#if 0
+/* ============================================================
+ * 以下为 466 库（旧 35 词）时期的 led_ctrl() 原始 case 表，
+ * 2026-08-12 因切换 548 库(28词)索引重写，此表已废弃。
+ * 保留供回溯参考，不参与编译。
+ * ============================================================ */
+int led_ctrl_466_old(uint16_t cmd)
+{
+    int retval = 0;
+
     /* 466 库 kw_string2[] 索引 (35条)：
      * 0=小小(忽略) 1=开灯 2=打开电灯 3=打开小夜灯 4=回来了
      * 5=关灯 6=关闭电灯 7=关闭小夜灯 8=出去了 9=睡觉了
@@ -384,6 +455,7 @@ int led_ctrl(uint16_t cmd)
 
     return retval;
 }
+#endif
 
 void led_loop(void)
 {

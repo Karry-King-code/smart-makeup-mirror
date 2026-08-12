@@ -5,7 +5,7 @@
 #include "zbitkws.h"
 #include "led_ctrl.h"
 
-#include "../modules/zbit_kws/libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.c"
+#include "../modules/zbit_kws/libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.c"
 
 #if ASR_RECOG_EN
 

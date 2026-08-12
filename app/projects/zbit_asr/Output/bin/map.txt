@@ -132,42 +132,42 @@ Archive member included to satisfy reference by file (symbol)
                               ..\..\platform\libs\libcodecs.a(layer3.o) (mad_huff_pair_table)
 ..\..\platform\libs\libdrivers.a(sd.o)
                               ..\..\platform\libs\libplatform.a(sd_api.o) (sd_read_wait)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
                               Output\obj\platform\bsp\bsp_asr.o (kws_get_version)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj) (melspectrogram_variavles_init)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj) (kws_fft_512_variavles_init)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj) (log_softmax_s16)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj) (FST_forward_viterbi_varibles_init)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj) (FST_idx)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj) (kws_inference_varibles_init)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj) (model_exp_LUT)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(log2_s32.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj) (log2_s32)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_dw.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj) (zbit_conv1d_dw_cache_re)
-..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_pw.c.obj)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj) (zbit_conv1d_pw_re)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj) (melspectrogram_variables_init)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj) (kws_fft_512_variables_init)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj) (log_softmax_s16)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj) (FST_forward_viterbi_variables_init)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj) (FST_idx)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj) (kws_inference_variables_init)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj) (model_exp_LUT)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(log2_s32.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj) (log2_s32)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_dw.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj) (zbit_conv1d_dw_cache_re)
+..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_pw.c.obj)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj) (zbit_conv1d_pw_re)
 ..\..\platform\libs\libgcc.a(_ashrdi3.o)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj) (__ashrdi3)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj) (__ashrdi3)
 ..\..\platform\libs\libgcc.a(adddf3.o)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj) (__adddf3)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj) (__adddf3)
 ..\..\platform\libs\libgcc.a(muldf3.o)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj) (__muldf3)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj) (__muldf3)
 ..\..\platform\libs\libgcc.a(fixunsdfsi.o)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj) (__fixunsdfsi)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj) (__fixunsdfsi)
 ..\..\platform\libs\libgcc.a(mulsf3.o)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj) (__mulsf3)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj) (__mulsf3)
 ..\..\platform\libs\libgcc.a(floatsisf.o)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj) (__floatsisf)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj) (__floatsisf)
 ..\..\platform\libs\libgcc.a(extendsfdf2.o)
-                              ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj) (__extendsfdf2)
+                              ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj) (__extendsfdf2)
 ..\..\platform\libs\libgcc.a(_clzsi2.o)
                               ..\..\platform\libs\libgcc.a(adddf3.o) (__clzsi2)
 ..\..\platform\libs\libgcc.a(_clz.o)
@@ -1517,87 +1517,77 @@ Discarded input sections
  .comment       0x0000000000000000       0x13 ..\..\platform\libs\libdrivers.a(sd.o)
  .riscv.attributes
                 0x0000000000000000       0x32 ..\..\platform\libs\libdrivers.a(sd.o)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.set_kw_offset
-                0x0000000000000000       0x44 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000000       0x40 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.get_viterbi_result
-                0x0000000000000000       0x28 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000000       0x28 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.online_greedy_decoder
-                0x0000000000000000       0x2e ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000000       0x2e ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.get_feature
-                0x0000000000000000       0x92 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000000       0x92 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.reset_beams
-                0x0000000000000000       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000000       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.kws_reset_decoding
-                0x0000000000000000       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000000       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.kws_can_output_result
-                0x0000000000000000       0x5e ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000000       0x5c ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .text.kws_set_wake
-                0x0000000000000000       0x18 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
+                0x0000000000000000       0x18 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
  .text.print_wav_tensor
-                0x0000000000000000        0x2 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
- .rodata.const_kws_ip
-                0x0000000000000000       0x28 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
+                0x0000000000000000        0x2 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
  .text.exp_LUT_init
-                0x0000000000000000       0xaa ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
- .text.softmax  0x0000000000000000       0xa8 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
+                0x0000000000000000       0xaa ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+ .text.softmax  0x0000000000000000       0xa8 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
  .text.log_softmax
-                0x0000000000000000      0x134 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
- .srodata.cst8  0x0000000000000000       0x10 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.getOneBeamSize
-                0x0000000000000000        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.init_kw_decoding
-                0x0000000000000000        0xa ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.set_pre_suppress
-                0x0000000000000000        0xa ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.greedy_decode_single
-                0x0000000000000000       0xb0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.get_aux_label
-                0x0000000000000000       0x3a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.beams_summary_idxs
-                0x0000000000000000        0x2 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.beams_summary
-                0x0000000000000000        0x2 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.print_beam
-                0x0000000000000000        0x2 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text.copy_beam
-                0x0000000000000000       0x8e ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
+                0x0000000000000000      0x134 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+ .srodata.cst8  0x0000000000000000       0x10 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .text.output_beam
+                0x0000000000000000       0x3a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
  .text.beam_nb_score
-                0x0000000000000000       0x2c ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
+                0x0000000000000000       0x1e ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .rodata.str1.4
+                0x0000000000000000      0x12a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .data.phonemes
+                0x0000000000000000       0xec ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .data.phonemes_ja
+                0x0000000000000000       0x88 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .sbss.background_score
+                0x0000000000000000        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
  .rodata.FST_end_states
-                0x0000000000000000       0x46 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(log2_s32.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(log2_s32.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(log2_s32.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_dw.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_dw.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_dw.c.obj)
- .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_pw.c.obj)
- .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_pw.c.obj)
- .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_pw.c.obj)
+                0x0000000000000000       0x38 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(log2_s32.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(log2_s32.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(log2_s32.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_dw.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_dw.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_dw.c.obj)
+ .text          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_pw.c.obj)
+ .data          0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_pw.c.obj)
+ .bss           0x0000000000000000        0x0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_pw.c.obj)
  .data          0x0000000000000000        0x0 ..\..\platform\libs\libgcc.a(_ashrdi3.o)
  .bss           0x0000000000000000        0x0 ..\..\platform\libs\libgcc.a(_ashrdi3.o)
  .text          0x0000000000000000      0x708 ..\..\platform\libs\libgcc.a(adddf3.o)
@@ -1916,18 +1906,18 @@ LOAD Output\obj\projects\zbit_asr\s_start.o
  *(.record*)
  *(.srodata*)
  .srodata.block_dw_in_zp
-                0x0000000000011f04        0x6 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
+                0x0000000000011f04        0x6 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
                 0x0000000000011f04                block_dw_in_zp
  *fill*         0x0000000000011f0a        0x2 
  .srodata.model_input_mul
-                0x0000000000011f0c        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
+                0x0000000000011f0c        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
                 0x0000000000011f0c                model_input_mul
  .srodata.model_input_zp
-                0x0000000000011f10        0x1 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
+                0x0000000000011f10        0x1 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
                 0x0000000000011f10                model_input_zp
  *fill*         0x0000000000011f11        0x3 
  .srodata.model_output_mul
-                0x0000000000011f14        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
+                0x0000000000011f14        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
                 0x0000000000011f14                model_output_mul
  *debug.o(.rodata*)
  *(.sleep_text*)
@@ -2183,213 +2173,211 @@ LOAD Output\obj\projects\zbit_asr\s_start.o
                 0x0000000010002538       0x66 Output\obj\projects\zbit_asr\functions\func_speaker.o
                 0x0000000010002538                func_speaker_process
                 0x000000001000253c                func_speaker
- .text.pwm_apply_color.constprop.15
+ .text.pwm_apply_color.constprop.10
                 0x000000001000259e       0x72 Output\obj\projects\zbit_asr\led_yw.o
- .text.led_update.constprop.14
+ .text.led_update.constprop.9
                 0x0000000010002610       0x3c Output\obj\projects\zbit_asr\led_yw.o
- .text.led_warn_flash.constprop.3
-                0x000000001000264c       0x4a Output\obj\projects\zbit_asr\led_yw.o
- .text.led_limit_flash.constprop.6
-                0x0000000010002696       0x2e Output\obj\projects\zbit_asr\led_yw.o
+ .text.led_limit_flash.constprop.4
+                0x000000001000264c       0x2e Output\obj\projects\zbit_asr\led_yw.o
  .text.led_ctrl_init
-                0x00000000100026c4       0x70 Output\obj\projects\zbit_asr\led_yw.o
-                0x00000000100026c4                led_ctrl_init
- *fill*         0x0000000010002734        0x0 
+                0x000000001000267a       0x70 Output\obj\projects\zbit_asr\led_yw.o
+                0x000000001000267a                led_ctrl_init
+ *fill*         0x00000000100026ea        0x2 
  .text.led_ctrl
-                0x0000000010002734      0x208 Output\obj\projects\zbit_asr\led_yw.o
-                0x0000000010002734                led_ctrl
+                0x00000000100026ec      0x150 Output\obj\projects\zbit_asr\led_yw.o
+                0x00000000100026ec                led_ctrl
  .text.led_loop
-                0x000000001000293c       0xfc Output\obj\projects\zbit_asr\led_yw.o
-                0x000000001000293c                led_loop
+                0x000000001000283c       0xfc Output\obj\projects\zbit_asr\led_yw.o
+                0x000000001000283c                led_loop
  .text.startup.main
-                0x0000000010002a38       0x74 Output\obj\projects\zbit_asr\main.o
-                0x0000000010002a38                main
+                0x0000000010002938       0x74 Output\obj\projects\zbit_asr\main.o
+                0x0000000010002938                main
  .text.func.speaker.msg
-                0x0000000010002aac       0x3a Output\obj\projects\zbit_asr\message\msg_speaker.o
-                0x0000000010002aac                func_speaker_message
+                0x00000000100029ac       0x3a Output\obj\projects\zbit_asr\message\msg_speaker.o
+                0x00000000100029ac                func_speaker_message
  .text.plugin_init
-                0x0000000010002ae6       0x32 Output\obj\projects\zbit_asr\plugin\plugin.o
-                0x0000000010002ae6                plugin_init
+                0x00000000100029e6       0x32 Output\obj\projects\zbit_asr\plugin\plugin.o
+                0x00000000100029e6                plugin_init
  .text.plugin_var_init
-                0x0000000010002b18        0x2 Output\obj\projects\zbit_asr\plugin\plugin.o
-                0x0000000010002b18                plugin_var_init
+                0x0000000010002a18        0x2 Output\obj\projects\zbit_asr\plugin\plugin.o
+                0x0000000010002a18                plugin_var_init
  .text.plugin_saradc_init
-                0x0000000010002b1a        0x2 Output\obj\projects\zbit_asr\plugin\plugin.o
-                0x0000000010002b1a                plugin_saradc_init
+                0x0000000010002a1a        0x2 Output\obj\projects\zbit_asr\plugin\plugin.o
+                0x0000000010002a1a                plugin_saradc_init
  .text.bsp.sys.init
-                0x0000000010002b1c      0x134 Output\obj\projects\zbit_asr\port\port_init.o
-                0x0000000010002bbc                power_on_off_init
-                0x0000000010002bbe                bsp_update_init
-                0x0000000010002bfc                bsp_sys_init
+                0x0000000010002a1c      0x134 Output\obj\projects\zbit_asr\port\port_init.o
+                0x0000000010002abc                power_on_off_init
+                0x0000000010002abe                bsp_update_init
+                0x0000000010002afc                bsp_sys_init
  .text.poweron_key_init
-                0x0000000010002c50        0x6 Output\obj\projects\zbit_asr\port\port_key.o
-                0x0000000010002c50                poweron_key_init
+                0x0000000010002b50        0x6 Output\obj\projects\zbit_asr\port\port_key.o
+                0x0000000010002b50                poweron_key_init
  .text.poweron_key_exit
-                0x0000000010002c56        0xa Output\obj\projects\zbit_asr\port\port_key.o
-                0x0000000010002c56                poweron_key_exit
+                0x0000000010002b56        0xa Output\obj\projects\zbit_asr\port\port_key.o
+                0x0000000010002b56                poweron_key_exit
  .text.get_poweron_key
-                0x0000000010002c60       0x14 Output\obj\projects\zbit_asr\port\port_key.o
-                0x0000000010002c60                get_poweron_key
- .text.bsp.pwm  0x0000000010002c74      0x476 Output\obj\projects\zbit_asr\port\port_pwm.o
-                0x0000000010002cc0                pwm_gpio_config
-                0x0000000010002cc6                bsp_pwm_clk_init
-                0x0000000010002cd6                bsp_pwm_io_map_init
-                0x0000000010002d86                bsp_pwm_map_init
-                0x0000000010002e4c                bsp_pwm_en
-                0x0000000010002ecc                bsp_pwm_inv_en
-                0x0000000010002f4e                bsp_pwm_pre_div
-                0x0000000010002fc2                bsp_pwm_mode_sel
-                0x0000000010002fd6                bsp_pwm_clk_sel
-                0x0000000010002fe6                bsp_tmr2pwm_init
-                0x0000000010003078                tmr2pwm_cfg_init
+                0x0000000010002b60       0x14 Output\obj\projects\zbit_asr\port\port_key.o
+                0x0000000010002b60                get_poweron_key
+ .text.bsp.pwm  0x0000000010002b74      0x476 Output\obj\projects\zbit_asr\port\port_pwm.o
+                0x0000000010002bc0                pwm_gpio_config
+                0x0000000010002bc6                bsp_pwm_clk_init
+                0x0000000010002bd6                bsp_pwm_io_map_init
+                0x0000000010002c86                bsp_pwm_map_init
+                0x0000000010002d4c                bsp_pwm_en
+                0x0000000010002dcc                bsp_pwm_inv_en
+                0x0000000010002e4e                bsp_pwm_pre_div
+                0x0000000010002ec2                bsp_pwm_mode_sel
+                0x0000000010002ed6                bsp_pwm_clk_sel
+                0x0000000010002ee6                bsp_tmr2pwm_init
+                0x0000000010002f78                tmr2pwm_cfg_init
  .text.timer_pwm_init
-                0x00000000100030ea       0xa0 Output\obj\projects\zbit_asr\port\port_pwm.o
-                0x00000000100030ea                timer_pwm_init
+                0x0000000010002fea       0xa0 Output\obj\projects\zbit_asr\port\port_pwm.o
+                0x0000000010002fea                timer_pwm_init
  .text.pll0_vco_band_trimming
-                0x000000001000318a       0x5a ..\..\platform\libs\libplatform.a(audio.o)
-                0x000000001000318a                pll0_vco_band_trimming
+                0x000000001000308a       0x5a ..\..\platform\libs\libplatform.a(audio.o)
+                0x000000001000308a                pll0_vco_band_trimming
  .text.adpll_init
-                0x00000000100031e4      0x11a ..\..\platform\libs\libplatform.a(audio.o)
-                0x00000000100031e4                adpll_init
- .text.audio    0x00000000100032fe      0x404 ..\..\platform\libs\libplatform.a(audio.o)
-                0x00000000100032fe                sdadc_analog_mic_start
-                0x00000000100035ce                sdadc_analog_mic_exit
-                0x00000000100036aa                pwroff_mic_bias_on
+                0x00000000100030e4      0x11a ..\..\platform\libs\libplatform.a(audio.o)
+                0x00000000100030e4                adpll_init
+ .text.audio    0x00000000100031fe      0x404 ..\..\platform\libs\libplatform.a(audio.o)
+                0x00000000100031fe                sdadc_analog_mic_start
+                0x00000000100034ce                sdadc_analog_mic_exit
+                0x00000000100035aa                pwroff_mic_bias_on
  .text.dac_cb_init
-                0x0000000010003702       0x20 ..\..\platform\libs\libplatform.a(dac.o)
-                0x0000000010003702                dac_cb_init
- .text.dac      0x0000000010003722      0x422 ..\..\platform\libs\libplatform.a(dac.o)
-                0x0000000010003722                dac_set_dvol
-                0x000000001000373a                dac_spr_set
-                0x0000000010003796                dac_io_map
-                0x0000000010003896                dac_fade_out
-                0x0000000010003968                dac_fade_in
-                0x0000000010003aa8                dac_fade_dig_out
-                0x0000000010003af2                dac_fade_dig_in
-                0x0000000010003b3c                mp3_autotune_play_set
+                0x0000000010003602       0x20 ..\..\platform\libs\libplatform.a(dac.o)
+                0x0000000010003602                dac_cb_init
+ .text.dac      0x0000000010003622      0x422 ..\..\platform\libs\libplatform.a(dac.o)
+                0x0000000010003622                dac_set_dvol
+                0x000000001000363a                dac_spr_set
+                0x0000000010003696                dac_io_map
+                0x0000000010003796                dac_fade_out
+                0x0000000010003868                dac_fade_in
+                0x00000000100039a8                dac_fade_dig_out
+                0x00000000100039f2                dac_fade_dig_in
+                0x0000000010003a3c                mp3_autotune_play_set
  .text.dac_power_on
-                0x0000000010003b44       0xc8 ..\..\platform\libs\libplatform.a(dac.o)
-                0x0000000010003b44                dac_power_on
- .text.sdadc    0x0000000010003c0c      0x1e6 ..\..\platform\libs\libplatform.a(sdadc.o)
-                0x0000000010003c0c                sdadc_spr_set
-                0x0000000010003c0e                sdadc_init
-                0x0000000010003ce8                sdadc_fix_lowtemperature
-                0x0000000010003d06                sdadc_start
-                0x0000000010003d88                sdadc_exit
+                0x0000000010003a44       0xc8 ..\..\platform\libs\libplatform.a(dac.o)
+                0x0000000010003a44                dac_power_on
+ .text.sdadc    0x0000000010003b0c      0x1e6 ..\..\platform\libs\libplatform.a(sdadc.o)
+                0x0000000010003b0c                sdadc_spr_set
+                0x0000000010003b0e                sdadc_init
+                0x0000000010003be8                sdadc_fix_lowtemperature
+                0x0000000010003c06                sdadc_start
+                0x0000000010003c88                sdadc_exit
  .text.sdadc_var_init
-                0x0000000010003df2       0x32 ..\..\platform\libs\libplatform.a(sdadc.o)
-                0x0000000010003df2                sdadc_var_init
+                0x0000000010003cf2       0x32 ..\..\platform\libs\libplatform.a(sdadc.o)
+                0x0000000010003cf2                sdadc_var_init
  .text.cm_next_freepage
-                0x0000000010003e24       0x34 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003d24       0x34 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_loadpage
-                0x0000000010003e58       0x10 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003d58       0x10 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_movepage
-                0x0000000010003e68       0x3c ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003d68       0x3c ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_release
-                0x0000000010003ea4       0x5e ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003da4       0x5e ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_write_cfgpage
-                0x0000000010003f02       0x68 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003e02       0x68 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_check_loadpage
-                0x0000000010003f6a       0x82 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003e6a       0x80 ..\..\platform\libs\libplatform.a(cm.o)
  .text.cm_check_page
-                0x0000000010003fec       0x6c ..\..\platform\libs\libplatform.a(cm.o)
- .text.cm_sync  0x0000000010004058       0x1a ..\..\platform\libs\libplatform.a(cm.o)
-                0x0000000010004058                cm_sync
- .text.cm_read  0x0000000010004072       0x28 ..\..\platform\libs\libplatform.a(cm.o)
-                0x0000000010004072                cm_read
+                0x0000000010003eea       0x6c ..\..\platform\libs\libplatform.a(cm.o)
+ .text.cm_sync  0x0000000010003f56       0x1a ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003f56                cm_sync
+ .text.cm_read  0x0000000010003f70       0x28 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003f70                cm_read
  .text.cm_write
-                0x000000001000409a       0x32 ..\..\platform\libs\libplatform.a(cm.o)
-                0x000000001000409a                cm_write
- .text.cm_init  0x00000000100040cc      0x1b0 ..\..\platform\libs\libplatform.a(cm.o)
-                0x00000000100040cc                cm_init
+                0x0000000010003f98       0x30 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003f98                cm_write
+ .text.cm_init  0x0000000010003fc8      0x1ae ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010003fc8                cm_init
  .text.os_spiflash_read
-                0x000000001000427c       0x16 ..\..\platform\libs\libplatform.a(os_flash.o)
-                0x000000001000427c                os_spiflash_read
+                0x0000000010004176       0x16 ..\..\platform\libs\libplatform.a(os_flash.o)
+                0x0000000010004176                os_spiflash_read
  .text.xcfg_init
-                0x0000000010004292       0x48 ..\..\platform\libs\libplatform.a(xcfg.o)
-                0x0000000010004292                xcfg_init
+                0x000000001000418c       0x48 ..\..\platform\libs\libplatform.a(xcfg.o)
+                0x000000001000418c                xcfg_init
  .text.sys_set_tmr_enable
-                0x00000000100042da        0x8 ..\..\platform\libs\libplatform.a(main.o)
-                0x00000000100042da                sys_set_tmr_enable
+                0x00000000100041d4        0x8 ..\..\platform\libs\libplatform.a(main.o)
+                0x00000000100041d4                sys_set_tmr_enable
  .text.platform_main
-                0x00000000100042e2      0x168 ..\..\platform\libs\libplatform.a(main.o)
-                0x00000000100042e2                platform_main
+                0x00000000100041dc      0x168 ..\..\platform\libs\libplatform.a(main.o)
+                0x00000000100041dc                platform_main
  .text.gpio_cfg_init
-                0x000000001000444a       0x36 ..\..\platform\libs\libplatform.a(gpio.o)
-                0x000000001000444a                gpio_cfg_init
+                0x0000000010004344       0x36 ..\..\platform\libs\libplatform.a(gpio.o)
+                0x0000000010004344                gpio_cfg_init
  .text.bsp.key.init
-                0x0000000010004480       0x62 ..\..\platform\libs\libplatform.a(key.o)
-                0x0000000010004480                key_var_init
+                0x000000001000437a       0x62 ..\..\platform\libs\libplatform.a(key.o)
+                0x000000001000437a                key_var_init
  .text.vddio_voltage_configure
-                0x00000000100044e2       0x5a ..\..\platform\libs\libplatform.a(pmu.o)
-                0x00000000100044e2                vddio_voltage_configure
+                0x00000000100043dc       0x5a ..\..\platform\libs\libplatform.a(pmu.o)
+                0x00000000100043dc                vddio_voltage_configure
  .text.lvd_level_set
-                0x000000001000453c       0x10 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x000000001000453c                lvd_level_set
+                0x0000000010004436       0x10 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x0000000010004436                lvd_level_set
  .text.pmu_voltage_configure
-                0x000000001000454c       0x60 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x000000001000454c                pmu_voltage_configure
+                0x0000000010004446       0x60 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x0000000010004446                pmu_voltage_configure
  .text.pmu_init
-                0x00000000100045ac       0x18 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x00000000100045ac                pmu_init
+                0x00000000100044a6       0x18 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x00000000100044a6                pmu_init
  .text.pmu_setclk_precfg
-                0x00000000100045c4       0x32 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x00000000100045c4                pmu_setclk_precfg
- .text.saradc   0x00000000100045f6       0xa0 ..\..\platform\libs\libplatform.a(saradc.o)
-                0x00000000100045f6                saradc_init
-                0x0000000010004650                saradc_exit
-                0x0000000010004690                saradc_baud_set
+                0x00000000100044be       0x32 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x00000000100044be                pmu_setclk_precfg
+ .text.saradc   0x00000000100044f0       0xa0 ..\..\platform\libs\libplatform.a(saradc.o)
+                0x00000000100044f0                saradc_init
+                0x000000001000454a                saradc_exit
+                0x000000001000458a                saradc_baud_set
  .text.debug_set
-                0x0000000010004696        0x8 ..\..\platform\libs\libplatform.a(debug.o)
-                0x0000000010004696                debug_set
+                0x0000000010004590        0x8 ..\..\platform\libs\libplatform.a(debug.o)
+                0x0000000010004590                debug_set
  .text.timer0_init
-                0x000000001000469e       0x4e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x000000001000469e                timer0_init
+                0x0000000010004598       0x4e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x0000000010004598                timer0_init
  .text.soft_irq_init
-                0x00000000100046ec       0x2c ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x00000000100046ec                soft_irq_init
+                0x00000000100045e6       0x2c ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x00000000100045e6                soft_irq_init
  .text.sdadc_irq_init
-                0x0000000010004718       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x0000000010004718                sdadc_irq_init
+                0x0000000010004612       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x0000000010004612                sdadc_irq_init
  .text.tmr2pwm_irq_init
-                0x0000000010004746       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x0000000010004746                tmr2pwm_irq_init
+                0x0000000010004640       0x2e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x0000000010004640                tmr2pwm_irq_init
  .text.wdt_irq_init
-                0x0000000010004774       0x32 ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x0000000010004774                wdt_irq_init
+                0x000000001000466e       0x32 ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x000000001000466e                wdt_irq_init
  .text.bsp.sys.init
-                0x00000000100047a6       0x3e ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x00000000100047a6                lvd_irq_init
+                0x00000000100046a0       0x3e ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x00000000100046a0                lvd_irq_init
  .text.lock_init
-                0x00000000100047e4       0x10 ..\..\platform\libs\libplatform.a(lock.o)
-                0x00000000100047e4                lock_init
+                0x00000000100046de       0x10 ..\..\platform\libs\libplatform.a(lock.o)
+                0x00000000100046de                lock_init
  .text.udivmoddi4
-                0x00000000100047f4       0x96 ..\..\platform\libs\libplatform.a(sys.o)
+                0x00000000100046ee       0x96 ..\..\platform\libs\libplatform.a(sys.o)
  .text.sys_rst_init
-                0x000000001000488a       0x1c ..\..\platform\libs\libplatform.a(sys.o)
-                0x000000001000488a                sys_rst_init
+                0x0000000010004784       0x1c ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004784                sys_rst_init
  .text.sys_rst_dump
-                0x00000000100048a6       0x86 ..\..\platform\libs\libplatform.a(sys.o)
-                0x00000000100048a6                sys_rst_dump
+                0x00000000100047a0       0x86 ..\..\platform\libs\libplatform.a(sys.o)
+                0x00000000100047a0                sys_rst_dump
  .text.sys_get_rc2m_clkhz
-                0x000000001000492c      0x114 ..\..\platform\libs\libplatform.a(sys.o)
-                0x000000001000492c                sys_get_rc2m_clkhz
+                0x0000000010004826      0x114 ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004826                sys_get_rc2m_clkhz
  .text.rc2m_clk_nhz_get
-                0x0000000010004a40       0x10 ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004a40                rc2m_clk_nhz_get
+                0x000000001000493a       0x10 ..\..\platform\libs\libplatform.a(sys.o)
+                0x000000001000493a                rc2m_clk_nhz_get
  .text.__udivdi3
-                0x0000000010004a50        0x6 ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004a50                __udivdi3
+                0x000000001000494a        0x6 ..\..\platform\libs\libplatform.a(sys.o)
+                0x000000001000494a                __udivdi3
  .text.sys_get_rand_key
-                0x0000000010004a56       0x76 ..\..\platform\libs\libplatform.a(sys.o)
-                0x0000000010004a56                sys_get_rand_key
- .text.sys_clk  0x0000000010004acc       0xec ..\..\platform\libs\libplatform.a(sys_clk.o)
-                0x0000000010004acc                get_sysclk_nhz
-                0x0000000010004afa                get_cur_sysclk
-                0x0000000010004b02                get_sd_rate
-                0x0000000010004b06                set_sd_baud
-                0x0000000010004b62                sysclk_update_baud
- *fill*         0x0000000010004bb8       0x48 
+                0x0000000010004950       0x76 ..\..\platform\libs\libplatform.a(sys.o)
+                0x0000000010004950                sys_get_rand_key
+ .text.sys_clk  0x00000000100049c6       0xec ..\..\platform\libs\libplatform.a(sys_clk.o)
+                0x00000000100049c6                get_sysclk_nhz
+                0x00000000100049f4                get_cur_sysclk
+                0x00000000100049fc                get_sd_rate
+                0x0000000010004a00                set_sd_baud
+                0x0000000010004a5c                sysclk_update_baud
+ *fill*         0x0000000010004ab2      0x14e 
  .text.set_sys_clk_do
                 0x0000000010004c00      0x1f2 ..\..\platform\libs\libplatform.a(sys_clk.o)
                 0x0000000010004c00                set_sys_clk_do
@@ -2400,712 +2388,698 @@ LOAD Output\obj\projects\zbit_asr\s_start.o
                 0x0000000010004eb6       0x54 ..\..\platform\libs\libplatform.a(voltage_trim.o)
                 0x0000000010004eb6                voltage_trim_value_init
  .text.zbitAuthenticate
-                0x0000000010004f0a       0xf2 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- .text.kws_top_varibles_init
-                0x0000000010004ffc       0x34 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000010004ffc                kws_top_varibles_init
+                0x0000000010004f0a       0xf2 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ .text.kws_top_variables_init
+                0x0000000010004ffc       0x34 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000010004ffc                kws_top_variables_init
  .text.kws_get_version
-                0x0000000010005030       0x1e ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000010005030       0x1e ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
                 0x0000000010005030                kws_get_version
  .text.getBufferSize
-                0x000000001000504e        0xc ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x000000001000504e        0xc ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
                 0x000000001000504e                getBufferSize
  .text.kws_load_input
-                0x000000001000505a      0x100 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x000000001000505a       0xfe ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
                 0x000000001000505a                kws_load_input
  .text.kws_preprocess
-                0x000000001000515a       0x84 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x000000001000515a                kws_preprocess
+                0x0000000010005158       0x84 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000010005158                kws_preprocess
  .text.kws_update_wake_status
-                0x00000000100051de       0x8e ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x00000000100051de                kws_update_wake_status
+                0x00000000100051dc       0x8a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x00000000100051dc                kws_update_wake_status
  .text.kws_reset_wake
-                0x000000001000526c       0x14 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x000000001000526c                kws_reset_wake
+                0x0000000010005266       0x14 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000010005266                kws_reset_wake
  .text.kws_init
-                0x0000000010005280       0xce ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000010005280                kws_init
+                0x000000001000527a       0xce ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x000000001000527a                kws_init
  .text.kws_classify
-                0x000000001000534e      0x166 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x000000001000534e                kws_classify
- .text.melspectrogram_variavles_init
-                0x00000000100054b4       0x10 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
-                0x00000000100054b4                melspectrogram_variavles_init
+                0x0000000010005348      0x166 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000010005348                kws_classify
+ .text.melspectrogram_variables_init
+                0x00000000100054ae       0x10 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+                0x00000000100054ae                melspectrogram_variables_init
  .text.wav_pre_emphasis
-                0x00000000100054c4       0x64 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
-                0x00000000100054c4                wav_pre_emphasis
+                0x00000000100054be       0x64 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+                0x00000000100054be                wav_pre_emphasis
  .text.melspectrogram_single_frame
-                0x0000000010005528      0x224 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
-                0x0000000010005528                melspectrogram_single_frame
+                0x0000000010005522      0x224 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+                0x0000000010005522                melspectrogram_single_frame
  .text.network_input_quantize
-                0x000000001000574c       0x3e ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
-                0x000000001000574c                network_input_quantize
+                0x0000000010005746       0x3e ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+                0x0000000010005746                network_input_quantize
  .text.kws_cftfsub
-                0x000000001000578a     0x11a4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
- .text.kws_fft_512_variavles_init
-                0x000000001000692e       0x66 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
-                0x000000001000692e                kws_fft_512_variavles_init
+                0x0000000010005784     0x11a4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+ .text.kws_fft_512_variables_init
+                0x0000000010006928        0x2 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+                0x0000000010006928                kws_fft_512_variables_init
  .text.kws_rdft
-                0x0000000010006994      0x36a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
-                0x0000000010006994                kws_rdft
+                0x000000001000692a      0x36a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+                0x000000001000692a                kws_rdft
  .text.kws_rfft_512
-                0x0000000010006cfe       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
-                0x0000000010006cfe                kws_rfft_512
+                0x0000000010006c94       0x1c ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+                0x0000000010006c94                kws_rfft_512
  .text.log_softmax_s16
-                0x0000000010006d18      0x116 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
-                0x0000000010006d18                log_softmax_s16
- .text.FST_forward_viterbi_varibles_init
-                0x0000000010006e2e       0x54 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010006e2e                FST_forward_viterbi_varibles_init
- .text.output_beam
-                0x0000000010006e82       0x44 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010006e82                output_beam
- .text.clear_greedy_hist
-                0x0000000010006ec6       0x10 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010006ec6                clear_greedy_hist
+                0x0000000010006cb0      0x116 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+                0x0000000010006cb0                log_softmax_s16
+ .text.FST_forward_viterbi_variables_init
+                0x0000000010006dc6       0x3c ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000010006dc6                FST_forward_viterbi_variables_init
  .text.init_beam
-                0x0000000010006ed6       0x38 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010006ed6                init_beam
+                0x0000000010006e02       0x3c ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000010006e02                init_beam
  .text.clear_beams
-                0x0000000010006f0e       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010006f0e                clear_beams
+                0x0000000010006e3e       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000010006e3e                clear_beams
  .text.reset_decoding
-                0x0000000010006f28       0x1a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010006f28                reset_decoding
+                0x0000000010006e58       0x40 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000010006e58                reset_decoding
  .text.beam_extend
-                0x0000000010006f42      0x204 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010006f42                beam_extend
+                0x0000000010006e98      0x1f8 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000010006e98                beam_extend
  .text.FST_viterbi_decode_single
-                0x0000000010007146      0x300 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010007146                FST_viterbi_decode_single
+                0x0000000010007090      0x3c6 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000010007090                FST_viterbi_decode_single
  .text.kws_decode_single
-                0x0000000010007446       0x6c ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000010007446                kws_decode_single
- .text.kws_inference_varibles_init
-                0x00000000100074b2       0x2a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
-                0x00000000100074b2                kws_inference_varibles_init
+                0x0000000010007456       0x5a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000010007456                kws_decode_single
+ .text.kws_inference_variables_init
+                0x00000000100074b0       0x2a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+                0x00000000100074b0                kws_inference_variables_init
  .text.cache_init
-                0x00000000100074dc       0x40 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
-                0x00000000100074dc                cache_init
+                0x00000000100074da       0x40 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+                0x00000000100074da                cache_init
  .text.kws_inference
-                0x000000001000751c       0x4a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
-                0x000000001000751c                kws_inference
+                0x000000001000751a       0x4a ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+                0x000000001000751a                kws_inference
  .text.log2_s32
-                0x0000000010007566       0x4c ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(log2_s32.c.obj)
-                0x0000000010007566                log2_s32
+                0x0000000010007564       0x4c ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(log2_s32.c.obj)
+                0x0000000010007564                log2_s32
  .text.zbit_conv1d_dw_cache_re
-                0x00000000100075b2      0x2c4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_dw.c.obj)
-                0x00000000100075b2                zbit_conv1d_dw_cache_re
+                0x00000000100075b0      0x2c4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_dw.c.obj)
+                0x00000000100075b0                zbit_conv1d_dw_cache_re
  .text.zbit_conv1d_pw_re
-                0x0000000010007876      0x3a6 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_pw.c.obj)
-                0x0000000010007876                zbit_conv1d_pw_re
- .text          0x0000000010007c1c       0x2e ..\..\platform\libs\libgcc.a(_ashrdi3.o)
-                0x0000000010007c1c                __ashrdi3
+                0x0000000010007874      0x3a6 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_pw.c.obj)
+                0x0000000010007874                zbit_conv1d_pw_re
+ .text          0x0000000010007c1a       0x2e ..\..\platform\libs\libgcc.a(_ashrdi3.o)
+                0x0000000010007c1a                __ashrdi3
  *(.wavdec*)
  *(.rodata*)
- *fill*         0x0000000010007c4a        0x2 
+ *fill*         0x0000000010007c48        0x0 
  .rodata.KW_TRG_MODE
-                0x0000000010007c4c       0x46 Output\obj\platform\bsp\bsp_asr.o
-                0x0000000010007c4c                KW_TRG_MODE
- *fill*         0x0000000010007c92        0x2 
+                0x0000000010007c48       0x38 Output\obj\platform\bsp\bsp_asr.o
+                0x0000000010007c48                KW_TRG_MODE
  .rodata.WW_TRG_MODE
-                0x0000000010007c94       0x46 Output\obj\platform\bsp\bsp_asr.o
-                0x0000000010007c94                WW_TRG_MODE
- *fill*         0x0000000010007cda        0x2 
+                0x0000000010007c80       0x38 Output\obj\platform\bsp\bsp_asr.o
+                0x0000000010007c80                WW_TRG_MODE
  .rodata.asr_start.str1.4
-                0x0000000010007cdc       0x44 Output\obj\platform\bsp\bsp_asr.o
+                0x0000000010007cb8       0x44 Output\obj\platform\bsp\bsp_asr.o
  .rodata.kw_string2
-                0x0000000010007d20      0x41a Output\obj\platform\bsp\bsp_asr.o
-                0x0000000010007d20                kw_string2
- *fill*         0x000000001000813a        0x2 
+                0x0000000010007cfc      0x348 Output\obj\platform\bsp\bsp_asr.o
+                0x0000000010007cfc                kw_string2
  .rodata.str1.4
-                0x000000001000813c       0x40 Output\obj\platform\bsp\bsp_asr.o
- .rodata.audio  0x000000001000817c       0x4a Output\obj\platform\bsp\bsp_audio.o
-                0x000000001000817c                mic_dig_tbl
- *fill*         0x00000000100081c6        0x2 
+                0x0000000010008044       0x40 Output\obj\platform\bsp\bsp_asr.o
+ .rodata.audio  0x0000000010008084       0x4a Output\obj\platform\bsp\bsp_audio.o
+                0x0000000010008084                mic_dig_tbl
+ *fill*         0x00000000100080ce        0x2 
  .rodata.audio_path_init.str1.4
-                0x00000000100081c8       0x1e Output\obj\platform\bsp\bsp_audio.o
- *fill*         0x00000000100081e6        0x2 
+                0x00000000100080d0       0x1e Output\obj\platform\bsp\bsp_audio.o
+ *fill*         0x00000000100080ee        0x2 
  .rodata.rec_cfg_tbl
-                0x00000000100081e8       0x10 Output\obj\platform\bsp\bsp_audio.o
-                0x00000000100081e8                rec_cfg_tbl
+                0x00000000100080f0       0x10 Output\obj\platform\bsp\bsp_audio.o
+                0x00000000100080f0                rec_cfg_tbl
  .rodata.__func__.5362
-                0x00000000100081f8        0x9 Output\obj\platform\bsp\bsp_dac.o
- *fill*         0x0000000010008201        0x3 
+                0x0000000010008100        0x9 Output\obj\platform\bsp\bsp_dac.o
+ *fill*         0x0000000010008109        0x3 
  .rodata.bsp.dac.str1.4
-                0x0000000010008204       0x11 Output\obj\platform\bsp\bsp_dac.o
- *fill*         0x0000000010008215        0x3 
- .rodata.dac    0x0000000010008218      0x158 Output\obj\platform\bsp\bsp_dac.o
-                0x0000000010008218                dig_vol_tbl
-                0x0000000010008294                dac_dvol_tbl_16
-                0x00000000100082b8                dac_dvol_tbl_32
-                0x00000000100082fc                dac_dvol_tbl_50
-                0x0000000010008364                dig_vol_tbl_up
+                0x000000001000810c       0x11 Output\obj\platform\bsp\bsp_dac.o
+ *fill*         0x000000001000811d        0x3 
+ .rodata.dac    0x0000000010008120      0x158 Output\obj\platform\bsp\bsp_dac.o
+                0x0000000010008120                dig_vol_tbl
+                0x000000001000819c                dac_dvol_tbl_16
+                0x00000000100081c0                dac_dvol_tbl_32
+                0x0000000010008204                dac_dvol_tbl_50
+                0x000000001000826c                dig_vol_tbl_up
  .rodata.dac.str1.4
-                0x0000000010008370        0x9 Output\obj\platform\bsp\bsp_dac.o
- *fill*         0x0000000010008379        0x3 
+                0x0000000010008278        0x9 Output\obj\platform\bsp\bsp_dac.o
+ *fill*         0x0000000010008281        0x3 
  .rodata.bsp.param.str1.4
-                0x000000001000837c       0x17 Output\obj\platform\bsp\bsp_param.o
- *fill*         0x0000000010008393        0x1 
+                0x0000000010008284       0x17 Output\obj\platform\bsp\bsp_param.o
+ *fill*         0x000000001000829b        0x1 
  .rodata.bsp.sys.init.str1.4
-                0x0000000010008394        0xf Output\obj\platform\bsp\bsp_sys.o
- *fill*         0x00000000100083a3        0x1 
+                0x000000001000829c        0xf Output\obj\platform\bsp\bsp_sys.o
+ *fill*         0x00000000100082ab        0x1 
  .rodata.sys_ram_info_dump.str1.4
-                0x00000000100083a4       0x9f Output\obj\platform\bsp\bsp_sys.o
- *fill*         0x0000000010008443        0x1 
+                0x00000000100082ac       0x9f Output\obj\platform\bsp\bsp_sys.o
+ *fill*         0x000000001000834b        0x1 
  .rodata.sha256_k
-                0x0000000010008444      0x100 Output\obj\platform\modules\auth\sha256.o
-                0x0000000010008444                sha256_k
+                0x000000001000834c      0x100 Output\obj\platform\modules\auth\sha256.o
+                0x000000001000834c                sha256_k
  .rodata.func.table
-                0x0000000010008544        0x1 Output\obj\projects\zbit_asr\config.o
-                0x0000000010008544                func_sort_table
- *fill*         0x0000000010008545        0x3 
+                0x000000001000844c        0x1 Output\obj\projects\zbit_asr\config.o
+                0x000000001000844c                func_sort_table
+ *fill*         0x000000001000844d        0x3 
  .rodata.__func__.5388
-                0x0000000010008548        0x9 Output\obj\projects\zbit_asr\functions\func.o
- *fill*         0x0000000010008551        0x3 
+                0x0000000010008450        0x9 Output\obj\projects\zbit_asr\functions\func.o
+ *fill*         0x0000000010008459        0x3 
  .rodata.func.msg.str1.4
-                0x0000000010008554       0xa9 Output\obj\projects\zbit_asr\functions\func.o
- *fill*         0x00000000100085fd        0x3 
+                0x000000001000845c       0xa9 Output\obj\projects\zbit_asr\functions\func.o
+ *fill*         0x0000000010008505        0x3 
  .rodata.func.process.str1.4
-                0x0000000010008600        0x2 Output\obj\projects\zbit_asr\functions\func.o
+                0x0000000010008508        0x2 Output\obj\projects\zbit_asr\functions\func.o
  .rodata.func.str1.4
-                0x0000000010008602        0x2 Output\obj\projects\zbit_asr\functions\func.o
+                0x000000001000850a        0x2 Output\obj\projects\zbit_asr\functions\func.o
                                           0x4 (size before relaxing)
- *fill*         0x0000000010008602        0x2 
+ *fill*         0x000000001000850a        0x2 
  .rodata.__func__.5374
-                0x0000000010008604        0xf Output\obj\projects\zbit_asr\functions\func_lowpwr.o
- *fill*         0x0000000010008613        0x1 
+                0x000000001000850c        0xf Output\obj\projects\zbit_asr\functions\func_lowpwr.o
+ *fill*         0x000000001000851b        0x1 
  .rodata.__func__.5469
-                0x0000000010008614        0xc Output\obj\projects\zbit_asr\functions\func_lowpwr.o
+                0x000000001000851c        0xc Output\obj\projects\zbit_asr\functions\func_lowpwr.o
  .rodata.lowpwr.pdn.str1.4
-                0x0000000010008620        0xd Output\obj\projects\zbit_asr\functions\func_lowpwr.o
+                0x0000000010008528        0xd Output\obj\projects\zbit_asr\functions\func_lowpwr.o
  .rodata.lowpwr.sleep.str1.4
-                0x000000001000862d        0x4 Output\obj\projects\zbit_asr\functions\func_lowpwr.o
- *fill*         0x000000001000862d        0x3 
+                0x0000000010008535        0x4 Output\obj\projects\zbit_asr\functions\func_lowpwr.o
+ *fill*         0x0000000010008535        0x3 
  .rodata.lowpwr_get_wakeup_source.str1.4
-                0x0000000010008630       0x3e Output\obj\projects\zbit_asr\functions\func_lowpwr.o
- *fill*         0x000000001000866e        0x2 
+                0x0000000010008538       0x3e Output\obj\projects\zbit_asr\functions\func_lowpwr.o
+ *fill*         0x0000000010008576        0x2 
  .rodata.__func__.5372
-                0x0000000010008670        0xd Output\obj\projects\zbit_asr\functions\func_speaker.o
+                0x0000000010008578        0xd Output\obj\projects\zbit_asr\functions\func_speaker.o
  .rodata.func.speaker.str1.4
-                0x000000001000867d        0x4 Output\obj\projects\zbit_asr\functions\func_speaker.o
- *fill*         0x000000001000867d        0x3 
+                0x0000000010008585        0x4 Output\obj\projects\zbit_asr\functions\func_speaker.o
+ *fill*         0x0000000010008585        0x3 
  .rodata.brightness_level_arr
-                0x0000000010008680       0x18 Output\obj\projects\zbit_asr\led_yw.o
+                0x0000000010008588       0x18 Output\obj\projects\zbit_asr\led_yw.o
  .rodata.led_ctrl_init.str1.4
-                0x0000000010008698       0x1e Output\obj\projects\zbit_asr\led_yw.o
- *fill*         0x00000000100086b6        0x2 
+                0x00000000100085a0       0x1e Output\obj\projects\zbit_asr\led_yw.o
+ *fill*         0x00000000100085be        0x2 
  .rodata.main.str1.4
-                0x00000000100086b8       0x6c Output\obj\projects\zbit_asr\main.o
+                0x00000000100085c0       0x6c Output\obj\projects\zbit_asr\main.o
  .rodata.func.speaker.msg.str1.4
-                0x0000000010008724        0x8 Output\obj\projects\zbit_asr\message\msg_speaker.o
+                0x000000001000862c        0x8 Output\obj\projects\zbit_asr\message\msg_speaker.o
  .rodata.bsp.sys.init.str1.4
-                0x000000001000872c       0x11 Output\obj\projects\zbit_asr\port\port_init.o
- *fill*         0x000000001000873d        0x3 
- .rodata.vol    0x0000000010008740        0x4 Output\obj\projects\zbit_asr\port\port_init.o
-                0x0000000010008740                maxvol_tbl
+                0x0000000010008634       0x11 Output\obj\projects\zbit_asr\port\port_init.o
+ *fill*         0x0000000010008645        0x3 
+ .rodata.vol    0x0000000010008648        0x4 Output\obj\projects\zbit_asr\port\port_init.o
+                0x0000000010008648                maxvol_tbl
  .rodata.__func__.5413
-                0x0000000010008744       0x10 Output\obj\projects\zbit_asr\port\port_pwm.o
+                0x000000001000864c       0x10 Output\obj\projects\zbit_asr\port\port_pwm.o
  .rodata.bsp.pwm.str1.4
-                0x0000000010008754        0x7 Output\obj\projects\zbit_asr\port\port_pwm.o
- *fill*         0x000000001000875b        0x1 
+                0x000000001000865c        0x7 Output\obj\projects\zbit_asr\port\port_pwm.o
+ *fill*         0x0000000010008663        0x1 
  .rodata.cm_check_loadpage.str1.4
-                0x000000001000875c       0x2a ..\..\platform\libs\libplatform.a(cm.o)
- *fill*         0x0000000010008786        0x2 
+                0x0000000010008664       0x2a ..\..\platform\libs\libplatform.a(cm.o)
+ *fill*         0x000000001000868e        0x2 
  .rodata.cm_init.str1.4
-                0x0000000010008788       0x30 ..\..\platform\libs\libplatform.a(cm.o)
+                0x0000000010008690       0x30 ..\..\platform\libs\libplatform.a(cm.o)
  .rodata.platform_main.str1.4
-                0x00000000100087b8       0x26 ..\..\platform\libs\libplatform.a(main.o)
- *fill*         0x00000000100087de        0x2 
+                0x00000000100086c0       0x26 ..\..\platform\libs\libplatform.a(main.o)
+ *fill*         0x00000000100086e6        0x2 
  .rodata.sys_rst_dump.str1.4
-                0x00000000100087e0       0x51 ..\..\platform\libs\libplatform.a(sys.o)
- *fill*         0x0000000010008831        0x3 
+                0x00000000100086e8       0x51 ..\..\platform\libs\libplatform.a(sys.o)
+ *fill*         0x0000000010008739        0x3 
  .rodata.sys_get_rc2m_clkhz.str1.4
-                0x0000000010008834       0x1d ..\..\platform\libs\libplatform.a(sys.o)
- *fill*         0x0000000010008851        0x3 
+                0x000000001000873c       0x1d ..\..\platform\libs\libplatform.a(sys.o)
+ *fill*         0x0000000010008759        0x3 
  .rodata.set_sys_clk.str1.4
-                0x0000000010008854        0xc ..\..\platform\libs\libplatform.a(sys_clk.o)
+                0x000000001000875c        0xc ..\..\platform\libs\libplatform.a(sys_clk.o)
  .rodata.__func__.0
-                0x0000000010008860        0xc ..\..\platform\libs\libplatform.a(sys_clk.o)
+                0x0000000010008768        0xc ..\..\platform\libs\libplatform.a(sys_clk.o)
  .rodata.sysclk
-                0x000000001000886c       0x38 ..\..\platform\libs\libplatform.a(sys_clk.o)
-                0x000000001000886c                sysclk_info_tbl
+                0x0000000010008774       0x38 ..\..\platform\libs\libplatform.a(sys_clk.o)
+                0x0000000010008774                sysclk_info_tbl
  .rodata.zbitAuthenticate.str1.4
-                0x00000000100088a4       0x11 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- *fill*         0x00000000100088b5        0x3 
+                0x00000000100087ac       0x11 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ *fill*         0x00000000100087bd        0x3 
  .rodata.kws_get_version.str1.4
-                0x00000000100088b8       0x44 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x00000000100087c0       0x44 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
                                          0x41 (size before relaxing)
  .rodata.hann_window
-                0x00000000100088fc      0x400 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x00000000100088fc                hann_window
+                0x0000000010008804      0x400 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000010008804                hann_window
  .rodata.mel_coef
-                0x0000000010008cfc      0x7a8 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000010008cfc                mel_coef
+                0x0000000010008c04      0x7a8 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000010008c04                mel_coef
  .rodata.mel_location
-                0x00000000100094a4       0x50 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x00000000100094a4                mel_location
- .rodata.const_w
-                0x00000000100094f4      0x400 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
+                0x00000000100093ac       0x50 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x00000000100093ac                mel_location
+ .rodata.kws_ip
+                0x00000000100093fc       0x28 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+                0x00000000100093fc                kws_ip
+ .rodata.w      0x0000000010009424      0x400 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
  .rodata.FST_aux_label
-                0x00000000100098f4      0x16a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
-                0x00000000100098f4                FST_aux_label
- *fill*         0x0000000010009a5e        0x2 
+                0x0000000010009824      0x140 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+                0x0000000010009824                FST_aux_label
  .rodata.FST_from
-                0x0000000010009a60      0x16a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
-                0x0000000010009a60                FST_from
- *fill*         0x0000000010009bca        0x2 
+                0x0000000010009964      0x140 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+                0x0000000010009964                FST_from
  .rodata.FST_idx
-                0x0000000010009bcc      0x128 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
-                0x0000000010009bcc                FST_idx
+                0x0000000010009aa4      0x10c ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+                0x0000000010009aa4                FST_idx
  .rodata.FST_label
-                0x0000000010009cf4       0xb5 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
-                0x0000000010009cf4                FST_label
- *fill*         0x0000000010009da9        0x3 
+                0x0000000010009bb0       0xa0 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+                0x0000000010009bb0                FST_label
  .rodata.block_dw_cache_ptr
-                0x0000000010009dac       0x18 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
-                0x0000000010009dac                block_dw_cache_ptr
+                0x0000000010009c50       0x18 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+                0x0000000010009c50                block_dw_cache_ptr
  .rodata.kws_model_bin
-                0x0000000010009dc4    0x311bc ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
-                0x0000000010009dc4                kws_model_bin
+                0x0000000010009c68    0x311bc ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+                0x0000000010009c68                kws_model_bin
  .rodata.model_exp_LUT
-                0x000000001003af80      0x400 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
-                0x000000001003af80                model_exp_LUT
+                0x000000001003ae24      0x400 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+                0x000000001003ae24                model_exp_LUT
  *(.rela*)
  .rela.asr_text.asr_deal
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.vad_text.kws.proc
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.thread.asr
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.vad.proc
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.asr_start
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.audio_path_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.audio_path_start
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.audio_path_exit
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_factory
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.dac
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.dac
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.dac.vtbl
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.dumpbuf_test
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.dumpbuf
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.dumpbuf
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.huart_module_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.dumphuart_io_test
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.dump_buf_test
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.huart_dump_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.music_res_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.music_res_exit
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3_res_play
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.esbc_res_play
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_res_play
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.music
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.param
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.e_get_adc_val_test
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.e_get_saradc_data.part.1
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.e_saradc_proc
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.cir_read
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.cir_write
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.sys
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sys_ram_info_dump
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.sys.init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sha256_update
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sha256_final
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sha256
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.power
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.key.init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.key
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.bsp.key
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g0
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g1
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g2
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g3
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g4
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g5
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g6
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.sdata.g7
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.getcfg_vddio_sel
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.get_vddio_voltage
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.getcfg_reset_sel
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.getcfg_mic_bias_method
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.func.process
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.func.msg
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.func
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.lowpwr_get_wakeup_source
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.lowpwr.sleep
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.pdncom_text.pwroff
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.lowpwr.pdn
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.lowpwr.pwroff
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.lowpwr.lowbat
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.speaker
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.func.speaker
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.func.speaker
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.rec
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.text.pwm_apply_color.constprop.15
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.text.led_update.constprop.14
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.text.led_warn_flash.constprop.3
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.text.led_limit_flash.constprop.6
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
+ .rela.text.pwm_apply_color.constprop.10
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
+ .rela.text.led_update.constprop.9
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
+ .rela.text.led_limit_flash.constprop.4
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.led_ctrl_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.led_ctrl
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.led_loop
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.startup.main
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.update_complete
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.func.speaker.msg
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.plugin_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.timer
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.bsp.pwm
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.timer_pwm_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.reset    0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.vector   0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
+ .rela.reset    0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
+ .rela.vector   0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.pll0_vco_band_trimming
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.adpll_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.audio
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.loudspk_mute_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.dac_power_on
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.aux.dnr
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.dac
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sdadc
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.music
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_loadpage
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_movepage
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_release
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_write_cfgpage
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_check_loadpage
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_check_page
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_release_all
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_read
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_read8
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_read16
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_read32
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_write
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_write8
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_write16
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_write32
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_clear
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cm_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.os_spiflash_read
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.spiflash1
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.xcfg_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.delay
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sysclk_set24m
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.boot_uart_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.platform_main
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.main_startup
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.compiler
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spi_mp3_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.vsbc_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spi_vsbc_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spi_esbc_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spi_esbc_link_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spi_wav_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.music_decode_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.mp3dec.pcm
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3_dec_pcm_out_cb
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_dec_pcm_out_fade
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.pcm_out_cb_merge_wav
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.music.init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spires
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spiflash_mp3_skip_start_size
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spiflash_mp3_skip_end_size
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.spires.loop
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3_res_play_kick
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.esbc_res_play_kick
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.esbc_res_play_exit
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.esbc_link_play_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.esbc_link_play_kick
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_spi_stream_read
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_spi_stream_seek
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_res_play_loop_back
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_res_play_init_do
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_res_play_kick
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_wait_fade_out
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.adcch_io_pu10k_enable
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.bsp.multikey
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.vbat
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.com_text.vddio
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.vddio_voltage_user_cfg
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.vddio_voltage_configure
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.pmu_voltage_configure
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.pmu_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wirte_align
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.wav_spiflash_rec_write_file
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_irq_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.irtx_irq_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.tkey_irq_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.freqdet_irq_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.lock_code_asr
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.lock_code_autotune
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sys_clk
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.update_sd0baud
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd_disk_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd_soft_detect
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_stop
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_read
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_read_start
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_read_kick
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_read_wait
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_write
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_write_start
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_write_kick
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_write_wait
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.sd0_go_idle_state
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.func.music
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.text     0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
+ .rela.text     0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.frame
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.bits
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.ld8a
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.lsp
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.lpc
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.post
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.pree
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.agc
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.asm.post_pro
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.asm.pred
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3dec.dec
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.wavdec.code
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.esbc.text.decgain
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3dec.loop
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3dec.layer1
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3dec.layer2
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3dec.layer3.huffdec
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.mp3dec.layer3.decode
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.zbitAuthenticate
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.set_kw_offset
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.kws_load_input
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.kws_preprocess
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.get_feature
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.reset_beams
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.kws_reset_decoding
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.kws_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.kws_classify
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.melspectrogram_single_frame
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.exp_LUT_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.log_softmax
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.log_softmax_s16
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
- .rela.text.get_aux_label
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.FST_viterbi_decode_single
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.cache_init
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.kws_inference
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.zbit_conv1d_dw_cache_re
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
  .rela.text.zbit_conv1d_pw_re
-                0x000000001003b380        0x0 Output\obj\platform\bsp\bsp_asr.o
-                0x000000001003b380        0x4 LONG 0x0
+                0x000000001003b224        0x0 Output\obj\platform\bsp\bsp_asr.o
+                0x000000001003b224        0x4 LONG 0x0
                 0x000000001003b400                . = ALIGN (0x200)
- *fill*         0x000000001003b384       0x7c 
+ *fill*         0x000000001003b228      0x1d8 
 
 .com_periph.rtc.alarm_set
                 0x000000001003b400        0x8
@@ -3126,7 +3100,7 @@ LOAD Output\obj\projects\zbit_asr\s_start.o
                 0x0000000000010800                __irq_stack = .
                 0x0000000000000400                __irq_stack_size = (__irq_stack - __irq_stack_start)
 
-.bss            0x0000000000010800      0x3ec
+.bss            0x0000000000010800      0x450
                 0x0000000000010800                __bss_start = .
  *(COMMON)
  COMMON         0x0000000000010800        0x4 Output\obj\platform\bsp\bsp_dac.o
@@ -3153,107 +3127,112 @@ LOAD Output\obj\projects\zbit_asr\s_start.o
  .bss.cm        0x0000000000010874      0x11c ..\..\platform\libs\libplatform.a(cm.o)
  .bss.sys       0x0000000000010990       0x20 ..\..\platform\libs\libplatform.a(main.o)
                 0x0000000000010990                sys
+ .bss.beam_local_score
+                0x00000000000109b0       0x70 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x00000000000109b0                beam_local_score
+ .bss.beam_local_time
+                0x0000000000010a20       0x1c ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000000010a20                beam_local_time
  .bss.FST_score
-                0x00000000000109b0      0x16a ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
-                0x00000000000109b0                FST_score
+                0x0000000000010a3c      0x140 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+                0x0000000000010a3c                FST_score
  *(.sbss*)
  .sbss.auth_succ_flag
-                0x0000000000010b1a        0x1 Output\obj\platform\bsp\bsp_asr.o
- *fill*         0x0000000000010b1b        0x1 
+                0x0000000000010b7c        0x1 Output\obj\platform\bsp\bsp_asr.o
+ *fill*         0x0000000000010b7d        0x3 
  .sbss.kws_wake_tick
-                0x0000000000010b1c        0x4 Output\obj\platform\bsp\bsp_asr.o
+                0x0000000000010b80        0x4 Output\obj\platform\bsp\bsp_asr.o
  .sbss.dac_fast_setup_en
-                0x0000000000010b20        0x1 Output\obj\platform\bsp\bsp_dac.o
-                0x0000000000010b20                dac_fast_setup_en
+                0x0000000000010b84        0x1 Output\obj\platform\bsp\bsp_dac.o
+                0x0000000000010b84                dac_fast_setup_en
  .sbss.dac_mute_sta_sel
-                0x0000000000010b21        0x1 Output\obj\platform\bsp\bsp_dac.o
-                0x0000000000010b21                dac_mute_sta_sel
- *fill*         0x0000000000010b22        0x2 
+                0x0000000000010b85        0x1 Output\obj\platform\bsp\bsp_dac.o
+                0x0000000000010b85                dac_mute_sta_sel
+ *fill*         0x0000000000010b86        0x2 
  .sbss.ticks.5343
-                0x0000000000010b24        0x4 Output\obj\projects\zbit_asr\functions\func.o
+                0x0000000000010b88        0x4 Output\obj\projects\zbit_asr\functions\func.o
  .sbss.beat_step
-                0x0000000000010b28        0x2 Output\obj\projects\zbit_asr\led_yw.o
- *fill*         0x0000000000010b2a        0x2 
+                0x0000000000010b8c        0x2 Output\obj\projects\zbit_asr\led_yw.o
+ *fill*         0x0000000000010b8e        0x2 
  .sbss.led_status
-                0x0000000000010b2c        0x4 Output\obj\projects\zbit_asr\led_yw.o
- .sbss.led_status_last.5503
-                0x0000000000010b30        0x4 Output\obj\projects\zbit_asr\led_yw.o
+                0x0000000000010b90        0x4 Output\obj\projects\zbit_asr\led_yw.o
+ .sbss.led_status_last.5486
+                0x0000000000010b94        0x4 Output\obj\projects\zbit_asr\led_yw.o
  .sbss.led_tick
-                0x0000000000010b34        0x4 Output\obj\projects\zbit_asr\led_yw.o
-                0x0000000000010b34                led_tick
+                0x0000000000010b98        0x4 Output\obj\projects\zbit_asr\led_yw.o
+                0x0000000000010b98                led_tick
  .sbss.time_set_flag
-                0x0000000000010b38        0x1 Output\obj\projects\zbit_asr\led_yw.o
-                0x0000000000010b38                time_set_flag
- .sbss.dac_en   0x0000000000010b39        0x1 Output\obj\projects\zbit_asr\plugin\plugin.o
-                0x0000000000010b39                dac_en
+                0x0000000000010b9c        0x1 Output\obj\projects\zbit_asr\led_yw.o
+                0x0000000000010b9c                time_set_flag
+ .sbss.dac_en   0x0000000000010b9d        0x1 Output\obj\projects\zbit_asr\plugin\plugin.o
+                0x0000000000010b9d                dac_en
  .sbss.dac_soft_gain
-                0x0000000000010b3a        0x1 Output\obj\projects\zbit_asr\plugin\plugin.o
-                0x0000000000010b3a                dac_soft_gain
+                0x0000000000010b9e        0x1 Output\obj\projects\zbit_asr\plugin\plugin.o
+                0x0000000000010b9e                dac_soft_gain
  .sbss.lvd_irq_en
-                0x0000000000010b3b        0x1 Output\obj\projects\zbit_asr\plugin\plugin.o
-                0x0000000000010b3b                lvd_irq_en
- .sbss.p        0x0000000000010b3c        0x8 ..\..\platform\libs\libplatform.a(dac.o)
-                0x0000000000010b3c                p
+                0x0000000000010b9f        0x1 Output\obj\projects\zbit_asr\plugin\plugin.o
+                0x0000000000010b9f                lvd_irq_en
+ .sbss.p        0x0000000000010ba0        0x8 ..\..\platform\libs\libplatform.a(dac.o)
+                0x0000000000010ba0                p
  .sbss.vddio_cur_sel
-                0x0000000000010b44        0x1 ..\..\platform\libs\libplatform.a(pmu.o)
-                0x0000000000010b44                vddio_cur_sel
- *fill*         0x0000000000010b45        0x3 
- .sbss.ms_tick  0x0000000000010b48        0x4 ..\..\platform\libs\libplatform.a(interrupt.o)
-                0x0000000000010b48                ms_tick
- .sbss.lock_cb  0x0000000000010b4c        0x8 ..\..\platform\libs\libplatform.a(lock.o)
+                0x0000000000010ba8        0x1 ..\..\platform\libs\libplatform.a(pmu.o)
+                0x0000000000010ba8                vddio_cur_sel
+ *fill*         0x0000000000010ba9        0x3 
+ .sbss.ms_tick  0x0000000000010bac        0x4 ..\..\platform\libs\libplatform.a(interrupt.o)
+                0x0000000000010bac                ms_tick
+ .sbss.lock_cb  0x0000000000010bb0        0x8 ..\..\platform\libs\libplatform.a(lock.o)
  .sbss.sys_trim
-                0x0000000000010b54        0x8 ..\..\platform\libs\libplatform.a(voltage_trim.o)
-                0x0000000000010b54                sys_trim
+                0x0000000000010bb8        0x8 ..\..\platform\libs\libplatform.a(voltage_trim.o)
+                0x0000000000010bb8                sys_trim
  .sbss.auth_flag.0
-                0x0000000000010b5c        0x1 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- *fill*         0x0000000000010b5d        0x3 
+                0x0000000000010bc0        0x1 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ *fill*         0x0000000000010bc1        0x3 
  .sbss.kws_status_
-                0x0000000000010b60        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000010bc4        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .sbss.rkws_buffer_counter
-                0x0000000000010b64        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000000010b64                rkws_buffer_counter
+                0x0000000000010bc8        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000000010bc8                rkws_buffer_counter
  .sbss.rkws_func
-                0x0000000000010b68        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000000010b68                rkws_func
+                0x0000000000010bcc        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000000010bcc                rkws_func
  .sbss.rkws_nn_buffer
-                0x0000000000010b6c        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000000010b6c                rkws_nn_buffer
+                0x0000000000010bd0        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000000010bd0                rkws_nn_buffer
  .sbss.sid_func
-                0x0000000000010b70        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000000010b70                sid_func
+                0x0000000000010bd4        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000000010bd4                sid_func
  .sbss.sid_pre_buffer
-                0x0000000000010b74        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000000010b74                sid_pre_buffer
+                0x0000000000010bd8        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000000010bd8                sid_pre_buffer
  .sbss.sid_pre_buffer_counter
-                0x0000000000010b78        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
-                0x0000000000010b78                sid_pre_buffer_counter
- .sbss.background_score
-                0x0000000000010b7c        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000000010b7c                background_score
+                0x0000000000010bdc        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+                0x0000000000010bdc                sid_pre_buffer_counter
  .sbss.max_index
-                0x0000000000010b80        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x0000000000010b80                max_index
+                0x0000000000010be0        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000000010be0                max_index
+ .sbss.max_p    0x0000000000010be4        0x4 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x0000000000010be4                max_p
  *(.buf*)
- .buf.key.cb    0x0000000000010b84        0xc Output\obj\platform\modules\key\key_scan.o
-                0x0000000000010b84                adc_cb
- .buf.func_cb   0x0000000000010b90        0xc Output\obj\projects\zbit_asr\functions\func.o
-                0x0000000000010b90                func_cb
+ .buf.key.cb    0x0000000000010be8        0xc Output\obj\platform\modules\key\key_scan.o
+                0x0000000000010be8                adc_cb
+ .buf.func_cb   0x0000000000010bf4        0xc Output\obj\projects\zbit_asr\functions\func.o
+                0x0000000000010bf4                func_cb
  .buf.bsp.sys_cb
-                0x0000000000010b9c       0x2c Output\obj\projects\zbit_asr\port\port_init.o
-                0x0000000000010b9c                sys_cb
- .buf.sdadc     0x0000000000010bc8        0x2 ..\..\platform\libs\libplatform.a(sdadc.o)
-                0x0000000000010bc8                sdadc_half_flag
-                0x0000000000010bc9                sdadc_all_flag
- *fill*         0x0000000000010bca        0x2 
- .buf.key.cb    0x0000000000010bcc       0x20 ..\..\platform\libs\libplatform.a(key.o)
-                0x0000000000010bdc                key_multi_cb
+                0x0000000000010c00       0x2c Output\obj\projects\zbit_asr\port\port_init.o
+                0x0000000000010c00                sys_cb
+ .buf.sdadc     0x0000000000010c2c        0x2 ..\..\platform\libs\libplatform.a(sdadc.o)
+                0x0000000000010c2c                sdadc_half_flag
+                0x0000000000010c2d                sdadc_all_flag
+ *fill*         0x0000000000010c2e        0x2 
+ .buf.key.cb    0x0000000000010c30       0x20 ..\..\platform\libs\libplatform.a(key.o)
+                0x0000000000010c40                key_multi_cb
  *(.avio_buf)
  *(.rodata.l2enc)
  *(.huart_buf)
  *(.uart_buf*)
  *(.music_buf)
-                0x0000000000010bec                __bss_end = .
-                0x00000000000003ec                __bss_size = (__bss_end - __bss_start)
+                0x0000000000010c50                __bss_end = .
+                0x0000000000000450                __bss_size = (__bss_end - __bss_start)
 
 .aram_mic       0x0000000000012700      0x600
  *(.mic_buf)
@@ -3268,38 +3247,32 @@ LOAD Output\obj\projects\zbit_asr\s_start.o
  *(.l2enc_sb_buf)
  *(.l2enc.buf*)
 
-.aram_dnn       0x0000000000019100     0x3260
+.aram_dnn       0x0000000000019100     0x2df8
  *(.kws.*)
  .kws.ram_buf   0x0000000000019100     0x1800 Output\obj\platform\bsp\bsp_asr.o
                 0x0000000000019100                med_buffer
                 0x0000000000019900                raw_buffer
- .kws.private   0x000000000001a900       0x24 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- .kws.private   0x000000000001a924        0x6 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
+ .kws.private   0x000000000001a900       0x24 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ .kws.private   0x000000000001a924        0x6 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
                 0x000000000001a924                frame_cnt
                 0x000000000001a928                prev_wav_data
- *fill*         0x000000000001a92a        0x2 
- .kws.private   0x000000000001a92c      0x428 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
-                0x000000000001ad2c                kws_ip
- *fill*         0x000000000001ad54        0x4 
- .kws.private   0x000000000001ad58       0x19 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x000000000001ad58                kw_output_countdown
-                0x000000000001ad5a                output_label
-                0x000000000001ad5c                is_suppressed
-                0x000000000001ad5d                use_kw_pre_suppress
-                0x000000000001ad60                global_step
-                0x000000000001ad64                init_steps
-                0x000000000001ad68                output_state
-                0x000000000001ad70                init_kw_decoding_flag
- *fill*         0x000000000001ad71        0x3 
- .kws.shared    0x000000000001ad74      0x702 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
-                0x000000000001ad74                beams
-                0x000000000001b458                greedy_out_steps_vect
- *fill*         0x000000000001b476        0x2 
- .kws.shared    0x000000000001b478      0x3a8 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
-                0x000000000001b478                buffer0
-                0x000000000001b658                buffer1
- .kws.shared    0x000000000001b820      0xb40 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
-                0x000000000001b820                block_dw_cache
+ *fill*         0x000000000001a92a        0x6 
+ .kws.private   0x000000000001a930       0x19 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x000000000001a930                kw_output_countdown
+                0x000000000001a932                output_label
+                0x000000000001a934                global_step
+                0x000000000001a938                init_steps
+                0x000000000001a940                output_state
+                0x000000000001a948                init_kw_decoding_flag
+ *fill*         0x000000000001a949        0x3 
+ .kws.shared    0x000000000001a94c      0x6c1 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+                0x000000000001a94c                beams
+ *fill*         0x000000000001b00d        0x3 
+ .kws.shared    0x000000000001b010      0x3a8 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+                0x000000000001b010                buffer0
+                0x000000000001b1f0                buffer1
+ .kws.shared    0x000000000001b3b8      0xb40 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+                0x000000000001b3b8                block_dw_cache
 
 .aram_msc
  *(.gpd_buf)
@@ -3341,7 +3314,7 @@ LOAD Output\obj\projects\zbit_asr\s_start.o
 LOAD ..\..\platform\libs\libplatform.a
 LOAD ..\..\platform\libs\libcodecs.a
 LOAD ..\..\platform\libs\libdrivers.a
-LOAD ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a
+LOAD ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a
 LOAD ..\..\platform\libs\libc.a
 LOAD ..\..\platform\libs\libgcc.a
 OUTPUT(Output\bin\app.rv32 elf32-littleriscv)
@@ -3388,17 +3361,17 @@ OUTPUT(Output\bin\app.rv32 elf32-littleriscv)
  .comment       0x0000000000000023       0x13 ..\..\platform\libs\libplatform.a(sys.o)
  .comment       0x0000000000000023       0x13 ..\..\platform\libs\libplatform.a(sys_clk.o)
  .comment       0x0000000000000023       0x13 ..\..\platform\libs\libplatform.a(voltage_trim.o)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(log2_s32.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_dw.c.obj)
- .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_pw.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(log2_s32.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_dw.c.obj)
+ .comment       0x0000000000000023       0x13 ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_pw.c.obj)
  .comment       0x0000000000000023       0x13 ..\..\platform\libs\libgcc.a(_ashrdi3.o)
 
 .riscv.attributes
@@ -3440,27 +3413,27 @@ OUTPUT(Output\bin\app.rv32 elf32-littleriscv)
  .riscv.attributes
                 0x0000000000000352       0x32 ..\..\platform\libs\libplatform.a(voltage_trim.o)
  .riscv.attributes
-                0x0000000000000384       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_top.c.obj)
+                0x0000000000000384       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_top.c.obj)
  .riscv.attributes
-                0x00000000000003af       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(melspectrogram.c.obj)
+                0x00000000000003af       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(melspectrogram.c.obj)
  .riscv.attributes
-                0x00000000000003da       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(rfft_512.c.obj)
+                0x00000000000003da       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(rfft_512.c.obj)
  .riscv.attributes
-                0x0000000000000405       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(softmax.c.obj)
+                0x0000000000000405       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(softmax.c.obj)
  .riscv.attributes
-                0x0000000000000430       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(FST_forward_viterbi.c.obj)
+                0x0000000000000430       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(FST_forward_viterbi.c.obj)
  .riscv.attributes
-                0x000000000000045b       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(fst.c.obj)
+                0x000000000000045b       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(fst.c.obj)
  .riscv.attributes
-                0x0000000000000486       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_inference.c.obj)
+                0x0000000000000486       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_inference.c.obj)
  .riscv.attributes
-                0x00000000000004b1       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(kws_model_bin.c.obj)
+                0x00000000000004b1       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(kws_model_bin.c.obj)
  .riscv.attributes
-                0x00000000000004dc       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(log2_s32.c.obj)
+                0x00000000000004dc       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(log2_s32.c.obj)
  .riscv.attributes
-                0x0000000000000507       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_dw.c.obj)
+                0x0000000000000507       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_dw.c.obj)
  .riscv.attributes
-                0x0000000000000532       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_466_180k_V3.1.0_cn_wd35_108_9fdde00_20260730_153447.a(conv_pw.c.obj)
+                0x0000000000000532       0x2b ..\..\platform\modules\zbit_kws\libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a(conv_pw.c.obj)
  .riscv.attributes
                 0x000000000000055d       0x26 ..\..\platform\libs\libgcc.a(_ashrdi3.o)
 
