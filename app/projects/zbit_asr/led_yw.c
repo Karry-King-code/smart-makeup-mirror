@@ -250,8 +250,10 @@ static void led_clear_timer(void)
 
 void led_ctrl_init(void)
 {
+    /* 保留开灯默认参数(唤醒后"打开灯光"用),但初始状态为灭:
+     * 烧录上电后蓝绿灯全灭,只有唤醒成功后才能通过命令点亮 */
     led_apply_poweron_default(&led_handle);
-    led_handle.on = true;
+    led_handle.on = false;
     led_tick = 0;
     led_clear_timer();
 

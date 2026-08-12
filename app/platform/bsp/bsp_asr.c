@@ -4,6 +4,7 @@
 #include "sha256.h"
 #include "zbitkws.h"
 #include "led_ctrl.h"
+#include "wake_ctrl.h"
 
 #include "../modules/zbit_kws/libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.c"
 
@@ -208,9 +209,14 @@ void asr_sdadc_process(u8 *ptr, u32 samples, int ch_mode)
     if((top>=0) && (prob >= WW_TRG_MODE[top]))
     {
         my_printf("Cmd:%d\nOutput: %s (%d)\n", top, kw_string2[top], prob);
-        /* 冷暖灯：无唤醒词，命令直出 */
-        led_ctrl((uint16_t)top);
+        /* 唤醒机制：唤醒词组合判定+命令门控。
+         * 未唤醒时命令词只打印不动作;唤醒成功后命令才生效 */
+        if (wake_ctrl_process((int16_t)top)) {
+            led_ctrl((uint16_t)top);
+        }
     }
+    /* 唤醒状态机：红灯闪烁/10秒超时 */
+    wake_ctrl_loop();
     led_loop();
 
 
@@ -244,6 +250,7 @@ void asr_start(void)
     }
 
     printf("kws version:%s\n", kws_get_version());
+    wake_ctrl_init();
     led_ctrl_init();
 //    uart_com_init(HUART_BAUD);
 
