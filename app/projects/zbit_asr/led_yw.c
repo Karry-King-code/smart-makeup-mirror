@@ -111,12 +111,12 @@ static int led_update(led_handle_t *handle)
     return 0;
 }
 
-/* 开灯默认：自然光 + 4档 */
+/* 开灯默认：白光(绿通道) + 最大亮度(5档=100%) */
 static void led_apply_poweron_default(led_handle_t *handle)
 {
-    handle->color_index = COLOR_NATURAL;
-    handle->brightness_level = BRIGHTNESS_LEVEL_4;
-    handle->brightness_val = brightness_level_arr[BRIGHTNESS_LEVEL_4];
+    handle->color_index = COLOR_COOL;
+    handle->brightness_level = BRIGHTNESS_LEVEL_5;
+    handle->brightness_val = brightness_level_arr[BRIGHTNESS_LEVEL_5];
 }
 
 static int led_yw_on(led_handle_t *handle)
@@ -281,7 +281,7 @@ int led_ctrl(uint16_t cmd)
      * 20=最大亮度 21=灯光最亮 22=最小亮度 23=灯光最暗
      * 24=睡觉模式 25=睡眠模式 26=定时模式 27=开始定时
      */
-    /* 本轮仅实现以下 6 组功能；其余词条识别到但暂不动作（default 忽略），
+    /* 本轮实现以下 9 组功能；其余词条识别到但暂不动作（default 忽略），
      * 后续按用户要求逐步添加 */
 
     switch (cmd) {
@@ -294,6 +294,33 @@ int led_ctrl(uint16_t cmd)
     case 6:   /* 关闭灯光 */
         retval = led_yw_off(&led_handle);
         led_clear_timer();
+        break;
+
+    case 7:   /* 白光灯 */
+    case 8:   /* 白色灯光 */
+    case 9:   /* 打开白光 */
+        if (!led_handle.on) {
+            led_yw_on(&led_handle);          /* 灭灯: 等同"打开灯光"(白光+100%) */
+        }
+        retval = led_set_color(&led_handle, COLOR_COOL);   /* 切白光=绿通道,亮度不变 */
+        break;
+
+    case 10:  /* 黄光灯 */
+    case 11:  /* 黄色灯光 */
+    case 12:  /* 打开黄光 */
+        if (!led_handle.on) {
+            led_yw_on(&led_handle);          /* 灭灯: 先开灯(白光+100%)再切色 */
+        }
+        retval = led_set_color(&led_handle, COLOR_WARM);   /* 切黄光=蓝通道,亮度不变 */
+        break;
+
+    case 13:  /* 中性灯 */
+    case 14:  /* 中性光 */
+    case 15:  /* 打开中性光 */
+        if (!led_handle.on) {
+            led_yw_on(&led_handle);          /* 灭灯: 先开灯(白光+100%)再切色 */
+        }
+        retval = led_set_color(&led_handle, COLOR_NATURAL); /* 切中性光=蓝绿,亮度不变 */
         break;
 
     case 16:  /* 暗一点 */
@@ -323,8 +350,7 @@ int led_ctrl(uint16_t cmd)
         }
         break;
 
-    /* 唤醒词(0/1/2)、白光(7/8/9)、黄光(10/11/12)、中性光(13/14/15)、
-     * 睡眠(24/25)、定时(26/27)：本轮识别到但不动作，后续逐步添加 */
+    /* 唤醒词(0/1/2)、睡眠(24/25)、定时(26/27)：识别到但不动作，后续逐步添加 */
     default:
         break;
     }
