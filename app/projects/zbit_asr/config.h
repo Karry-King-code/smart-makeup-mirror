@@ -35,7 +35,7 @@
 #define GUI_SELECT                      GUI_NO                      //GUI Display Select
 #define PIN_SOP_SEL                     2                           //芯片SOP引脚数选择:0-SOP16, 1-SOP8, 2-使用efuse默认值
 #define SYS_BRAM_EN                     0                           //是否使能bram(使能后会从cache中锁住4k作为bram使用)
-#define UART0_PRINTF_SEL                PRINTF_PA8                 //调试串口：SOP8脚6为PA1/2/3同键，勿用PA2；改用未用脚组PA8
+#define UART0_PRINTF_SEL                PRINTF_PA3                 //调试串口：SOP8脚6为PA1/2/3同键，勿用PA2(烧录UTX)；PA7/8/9已被LED占用故不用PA8；PA3为空闲调试脚，接J2调试口
 #define USER_BOOT_UPDATE_EN             0                           //是否开启用户二次BOOT升级功能
 
 /*****************************************************************************
