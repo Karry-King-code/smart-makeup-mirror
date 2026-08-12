@@ -417,7 +417,7 @@ def read_serial(
 
     logs: list[LogEntry] = []
     start_time = time.time()
-    line_buffer = ""
+    line_buffer = b""
     save_handle = None
 
     if save_file:
@@ -443,40 +443,40 @@ def read_serial(
                 except pyserial.SerialException as exc:
                     raise RuntimeError(f"串口读取失败: {exc}") from exc
 
-                # 编码兼容：优先 UTF-8；解码失败（如嵌入式固件输出 GBK 中文）时回退 GBK
-                try:
-                    text = data.decode("utf-8")
-                except UnicodeDecodeError:
-                    text = data.decode("gbk", errors="replace")
-                for char in text:
-                    if char == "\r":
-                        continue
-                    if char == "\n":
-                        if not line_buffer:
-                            continue
-
-                        clean_line = strip_ansi(line_buffer)
-                        if show_timestamp:
-                            stamp = datetime.now().strftime("%H:%M:%S.%f")[:-3]
-                            display_line = f"[{stamp}] {clean_line}"
-                        else:
-                            display_line = clean_line
-
-                        print(display_line)
-                        logs.append(LogEntry(raw=line_buffer, clean=clean_line, timestamp=time.time()))
-
-                        if save_handle is not None:
-                            save_handle.write(clean_line + "\n")
-                            save_handle.flush()
-
-                        if wait_pattern and wait_pattern in clean_line:
-                            print(f"\n✅ 检测到关键字符串: {wait_pattern}")
-                            return logs
-
-                        line_buffer = ""
+                # 字节级缓冲 + 整行解码：避免数据块边界切断多字节字符(UTF-8/GBK)导致乱码
+                line_buffer += data
+                while b"\n" in line_buffer:
+                    line_bytes, line_buffer = line_buffer.split(b"\n", 1)
+                    line_bytes = line_bytes.rstrip(b"\r")
+                    if not line_bytes.strip():
                         continue
 
-                    line_buffer += char
+                    # 编码兼容：优先 UTF-8；失败回退 GBK；仍失败则用替换字符
+                    try:
+                        raw_line = line_bytes.decode("utf-8")
+                    except UnicodeDecodeError:
+                        try:
+                            raw_line = line_bytes.decode("gbk")
+                        except UnicodeDecodeError:
+                            raw_line = line_bytes.decode("gbk", errors="replace")
+
+                    clean_line = strip_ansi(raw_line)
+                    if show_timestamp:
+                        stamp = datetime.now().strftime("%H:%M:%S.%f")[:-3]
+                        display_line = f"[{stamp}] {clean_line}"
+                    else:
+                        display_line = clean_line
+
+                    print(display_line)
+                    logs.append(LogEntry(raw=raw_line, clean=clean_line, timestamp=time.time()))
+
+                    if save_handle is not None:
+                        save_handle.write(clean_line + "\n")
+                        save_handle.flush()
+
+                    if wait_pattern and wait_pattern in clean_line:
+                        print(f"\n✅ 检测到关键字符串: {wait_pattern}")
+                        return logs
 
             if duration is None and not monitor_mode and wait_pattern is None:
                 break
