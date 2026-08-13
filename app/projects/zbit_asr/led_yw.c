@@ -56,6 +56,7 @@ typedef enum {
     LED_TIMER_DEFAULT = 0,
     LED_TIMER_10MIN,
     LED_TIMER_30MIN,
+    LED_TIMER_60S,          /* 睡眠模式: 60s 自动关灯 */
 } led_timer_status;
 
 static led_timer_status led_status = LED_TIMER_DEFAULT;
@@ -283,8 +284,15 @@ int led_ctrl(uint16_t cmd)
      * 20=最大亮度 21=灯光最亮 22=最小亮度 23=灯光最暗
      * 24=睡觉模式 25=睡眠模式 26=定时模式 27=开始定时
      */
-    /* 本轮实现以下 9 组功能；其余词条识别到但暂不动作（default 忽略），
+    /* 本轮实现以下 10 组功能；其余词条识别到但暂不动作（default 忽略），
      * 后续按用户要求逐步添加 */
+
+    /* 睡眠模式60s倒计时内：其他命令词(除24/25睡眠命令外)取消自动关灯定时,
+     * 命令本身照常执行——重新说"睡觉模式/睡眠模式"才重新计时60s。
+     * 唤醒词(0/1/2)不会流到此函数,天然不影响睡眠定时 */
+    if ((cmd != 24) && (cmd != 25) && (led_status == LED_TIMER_60S)) {
+        led_clear_timer();
+    }
 
     switch (cmd) {
     case 3:   /* 我回来了 */
@@ -352,7 +360,22 @@ int led_ctrl(uint16_t cmd)
         }
         break;
 
-    /* 唤醒词(0/1/2)、睡眠(24/25)、定时(26/27)：识别到但不动作，后续逐步添加 */
+    case 24:  /* 睡觉模式 */
+    case 25:  /* 睡眠模式 */
+        /* 睡眠模式: 绿光(同"打开黄光"=COLOR_WARM/PA4) + 20%亮度, 60s后自动关灯。
+         * 仅唤醒状态下可执行(命令门控在 bsp_asr.c);
+         * 睡眠倒计时内听到其他命令词 → 取消定时且命令照常执行, 需重说本命令重新计时 */
+        if (!led_handle.on) {
+            led_yw_on(&led_handle);              /* 灭灯时先开灯(恢复上次状态) */
+        }
+        led_set_color(&led_handle, COLOR_WARM);
+        led_set_level(&led_handle, BRIGHTNESS_LEVEL_1);
+        led_status = LED_TIMER_60S;
+        time_set_flag = true;
+        led_tick = 0;
+        break;
+
+    /* 唤醒词(0/1/2)、定时(26/27)：识别到但不动作，后续逐步添加 */
     default:
         break;
     }
@@ -515,6 +538,14 @@ void led_loop(void)
             }
         } else if (LED_TIMER_30MIN == led_status) {
             if (led_tick >= 30 * 60 * 1000) {
+                led_status = LED_TIMER_DEFAULT;
+                time_set_flag = false;
+                led_yw_off(&led_handle);
+                led_tick = 0;
+            }
+        } else if (LED_TIMER_60S == led_status) {
+            /* 睡眠模式: 60s 到点自动关灯 */
+            if (led_tick >= 60 * 1000) {
                 led_status = LED_TIMER_DEFAULT;
                 time_set_flag = false;
                 led_yw_off(&led_handle);
