@@ -284,14 +284,16 @@ int led_ctrl(uint16_t cmd)
      * 20=最大亮度 21=灯光最亮 22=最小亮度 23=灯光最暗
      * 24=睡觉模式 25=睡眠模式 26=定时模式 27=开始定时
      */
-    /* 本轮实现以下 10 组功能；其余词条识别到但暂不动作（default 忽略），
+    /* 本轮实现以下 11 组功能；其余词条识别到但暂不动作（default 忽略），
      * 后续按用户要求逐步添加 */
 
-    /* 睡眠模式60s倒计时内：其他命令词(除24/25睡眠命令外)取消自动关灯定时,
-     * 命令本身照常执行——重新说"睡觉模式/睡眠模式"才重新计时60s。
-     * 唤醒词(0/1/2)不会流到此函数,天然不影响睡眠定时 */
-    if ((cmd != 24) && (cmd != 25) && (led_status == LED_TIMER_60S)) {
-        led_clear_timer();
+    /* 睡眠(60s)/定时(30min)倒计时内：其他命令词(除24/25睡眠、26/27定时命令外)
+     * 取消自动关灯定时, 命令本身照常执行——重新说定时命令才重新计时。
+     * 唤醒词(0/1/2)不会流到此函数,天然不影响定时 */
+    if ((led_status == LED_TIMER_60S) || (led_status == LED_TIMER_30MIN)) {
+        if ((cmd != 24) && (cmd != 25) && (cmd != 26) && (cmd != 27)) {
+            led_clear_timer();
+        }
     }
 
     switch (cmd) {
@@ -373,9 +375,24 @@ int led_ctrl(uint16_t cmd)
         led_status = LED_TIMER_60S;
         time_set_flag = true;
         led_tick = 0;
+        led_limit_flash(&led_handle);    /* 闪烁1下: 提示已听进去并进入睡眠 */
         break;
 
-    /* 唤醒词(0/1/2)、定时(26/27)：识别到但不动作，后续逐步添加 */
+    case 26:  /* 定时模式 */
+    case 27:  /* 开始定时 */
+        /* 定时模式: 保持当前灯光状态不变, 30分钟后自动关灯。
+         * 仅亮灯状态可执行(灭灯无反应);
+         * 倒计时内其他命令词 → 取消定时且命令照常执行, 重说本命令重新计30分钟 */
+        if (!led_handle.on) {
+            break;                       /* 灭灯: 无反应 */
+        }
+        led_status = LED_TIMER_30MIN;
+        time_set_flag = true;
+        led_tick = 0;
+        led_limit_flash(&led_handle);    /* 闪烁1下: 提示已听进去并进入定时 */
+        break;
+
+    /* 唤醒词(0/1/2)：识别到但不动作 */
     default:
         break;
     }
