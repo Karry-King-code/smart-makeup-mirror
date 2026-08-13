@@ -6,7 +6,7 @@
 #include "led_ctrl.h"
 #include "wake_ctrl.h"
 
-#include "../modules/zbit_kws/libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.c"
+#include "../modules/zbit_kws/libkws_AB169_611_180k_V3.1.0_cn_wd28_108_83e389a_20260813_135455.c"
 
 #if ASR_RECOG_EN
 

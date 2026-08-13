@@ -274,87 +274,87 @@ int led_ctrl(uint16_t cmd)
 {
     int retval = 0;
 
-    /* 548 库 kw_string2[] 索引 (28条)：
-     * 0=你好(唤醒词) 1=小镜(唤醒词) 2=小镜小镜(唤醒词)
-     * 3=我回来了 4=打开灯光 5=我出去了 6=关闭灯光
-     * 7=白光灯 8=白色灯光 9=打开白光
-     * 10=黄光灯 11=黄色灯光 12=打开黄光
-     * 13=中性灯 14=中性光 15=打开中性光
-     * 16=暗一点 17=调暗一点 18=亮一点 19=调亮一点
-     * 20=最大亮度 21=灯光最亮 22=最小亮度 23=灯光最暗
-     * 24=睡觉模式 25=睡眠模式 26=定时模式 27=开始定时
+    /* 611 库 kw_string2[] 索引 (27条)：
+     * 0=你好小镜(唤醒词) 1=小镜小镜(唤醒词)
+     * 2=我回来了 3=打开灯光 4=我出去了 5=关闭灯光
+     * 6=白光灯 7=白色灯光 8=打开白光
+     * 9=黄光灯 10=黄色灯光 11=打开黄光
+     * 12=中性灯 13=中性光 14=打开中性光
+     * 15=暗一点 16=调暗一点 17=亮一点 18=调亮一点
+     * 19=最大亮度 20=灯光最亮 21=最小亮度 22=灯光最暗
+     * 23=睡觉模式 24=睡眠模式 25=定时模式 26=开始定时
      */
     /* 本轮实现以下 11 组功能；其余词条识别到但暂不动作（default 忽略），
      * 后续按用户要求逐步添加 */
 
-    /* 睡眠(60s)/定时(30min)倒计时内：其他命令词(除24/25睡眠、26/27定时命令外)
+    /* 睡眠(60s)/定时(30min)倒计时内：其他命令词(除23/24睡眠、25/26定时命令外)
      * 取消自动关灯定时, 命令本身照常执行——重新说定时命令才重新计时。
-     * 唤醒词(0/1/2)不会流到此函数,天然不影响定时 */
+     * 唤醒词(0/1)不会流到此函数,天然不影响定时 */
     if ((led_status == LED_TIMER_60S) || (led_status == LED_TIMER_30MIN)) {
-        if ((cmd != 24) && (cmd != 25) && (cmd != 26) && (cmd != 27)) {
+        if ((cmd != 23) && (cmd != 24) && (cmd != 25) && (cmd != 26)) {
             led_clear_timer();
         }
     }
 
     switch (cmd) {
-    case 3:   /* 我回来了 */
-    case 4:   /* 打开灯光 */
+    case 2:   /* 我回来了 */
+    case 3:   /* 打开灯光 */
         retval = led_yw_on(&led_handle);
         break;
 
-    case 5:   /* 我出去了 */
-    case 6:   /* 关闭灯光 */
+    case 4:   /* 我出去了 */
+    case 5:   /* 关闭灯光 */
         retval = led_yw_off(&led_handle);
         led_clear_timer();
         break;
 
-    case 7:   /* 白光灯 */
-    case 8:   /* 白色灯光 */
-    case 9:   /* 打开白光 */
+    case 6:   /* 白光灯 */
+    case 7:   /* 白色灯光 */
+    case 8:   /* 打开白光 */
         if (!led_handle.on) {
             led_yw_on(&led_handle);          /* 灭灯: 先开灯(恢复上次亮度)再切色 */
         }
         retval = led_set_color(&led_handle, COLOR_COOL);   /* 切白光=绿通道,亮度不变 */
         break;
 
-    case 10:  /* 黄光灯 */
-    case 11:  /* 黄色灯光 */
-    case 12:  /* 打开黄光 */
+    case 9:   /* 黄光灯 */
+    case 10:  /* 黄色灯光 */
+    case 11:  /* 打开黄光 */
         if (!led_handle.on) {
             led_yw_on(&led_handle);          /* 灭灯: 先开灯(恢复上次亮度)再切色 */
         }
         retval = led_set_color(&led_handle, COLOR_WARM);   /* 切黄光=蓝通道,亮度不变 */
         break;
 
-    case 13:  /* 中性灯 */
-    case 14:  /* 中性光 */
-    case 15:  /* 打开中性光 */
+    case 12:  /* 中性灯 */
+    case 13:  /* 中性光 */
+    case 14:  /* 打开中性光 */
         if (!led_handle.on) {
             led_yw_on(&led_handle);          /* 灭灯: 先开灯(恢复上次亮度)再切色 */
         }
         retval = led_set_color(&led_handle, COLOR_NATURAL); /* 切中性光=蓝绿,亮度不变 */
         break;
 
-    case 16:  /* 暗一点 */
-    case 17:  /* 调暗一点 */
+    case 15:  /* 暗一点 */
+    case 16:  /* 调暗一点 */
         retval = led_dec_bright(&led_handle);
         break;
 
-    case 18:  /* 亮一点 */
-    case 19:  /* 调亮一点 */
+    case 17:  /* 亮一点 */
+    case 18:  /* 调亮一点 */
         retval = led_inc_bright(&led_handle);
         break;
 
-    case 20:  /* 最大亮度 */
-    case 21:  /* 灯光最亮（与最大亮度相同效果） */
+    case 19:  /* 最大亮度 */
+    case 20:  /* 灯光最亮（与最大亮度相同效果） */
         if (led_handle.on && led_handle.brightness_level >= BRIGHTNESS_LEVEL_5) {
             led_limit_flash(&led_handle);
         } else {
             retval = led_set_level(&led_handle, BRIGHTNESS_LEVEL_5);
         }
         break;
-    case 22:  /* 最小亮度 */
-    case 23:  /* 灯光最暗（与最小亮度相同效果） */
+    case 21:  /* 最小亮度 */
+    case 22:  /* 灯光最暗（与最小亮度相同效果） */
         if (led_handle.on && led_handle.brightness_level <= BRIGHTNESS_LEVEL_1) {
             led_limit_flash(&led_handle);
         } else {
@@ -362,8 +362,8 @@ int led_ctrl(uint16_t cmd)
         }
         break;
 
-    case 24:  /* 睡觉模式 */
-    case 25:  /* 睡眠模式 */
+    case 23:  /* 睡觉模式 */
+    case 24:  /* 睡眠模式 */
         /* 睡眠模式: 绿光(同"打开黄光"=COLOR_WARM/PA4) + 20%亮度, 60s后自动关灯。
          * 仅唤醒状态下可执行(命令门控在 bsp_asr.c);
          * 睡眠倒计时内听到其他命令词 → 取消定时且命令照常执行, 需重说本命令重新计时 */
@@ -378,8 +378,8 @@ int led_ctrl(uint16_t cmd)
         led_limit_flash(&led_handle);    /* 闪烁1下: 提示已听进去并进入睡眠 */
         break;
 
-    case 26:  /* 定时模式 */
-    case 27:  /* 开始定时 */
+    case 25:  /* 定时模式 */
+    case 26:  /* 开始定时 */
         /* 定时模式: 保持当前灯光状态不变, 30分钟后自动关灯。
          * 仅亮灯状态可执行(灭灯无反应);
          * 倒计时内其他命令词 → 取消定时且命令照常执行, 重说本命令重新计30分钟 */
@@ -392,7 +392,7 @@ int led_ctrl(uint16_t cmd)
         led_limit_flash(&led_handle);    /* 闪烁1下: 提示已听进去并进入定时 */
         break;
 
-    /* 唤醒词(0/1/2)：识别到但不动作 */
+    /* 唤醒词(0/1)：识别到但不动作 */
     default:
         break;
     }

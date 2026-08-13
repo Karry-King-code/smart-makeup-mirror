@@ -15,9 +15,6 @@ typedef enum {
 
 static wake_state_t wake_state = WAKE_OFF;
 static int16_t state_cnt = 0;        /* 当前状态帧计数(每帧约48ms) */
-static int32_t frame_cnt = 0;        /* 全局帧计数(时间戳基准,溢出需2^31帧≈1240天) */
-static int32_t hello_tick = -1;      /* 最近"你好"(idx=0)命中的帧计数 */
-static int32_t xiaojing_tick = -1;   /* 最近"小镜"(idx=1)命中的帧计数 */
 
 /* ---------------- 红灯 GPIO ---------------- */
 
@@ -58,51 +55,26 @@ void wake_ctrl_init(void)
 {
     wake_state = WAKE_OFF;
     state_cnt = 0;
-    frame_cnt = 0;
-    hello_tick = -1;
-    xiaojing_tick = -1;
     red_led_init();
 }
 
 bool wake_ctrl_process(int16_t top)
 {
-    /* 唤醒词 (0=你好, 1=小镜, 2=小镜小镜) */
-    if (top >= 0 && top <= 2) {
+    /* 唤醒词 (0=你好小镜, 1=小镜小镜) */
+    if (top >= 0 && top <= 1) {
         /* 唤醒保持中: 保持唤醒,刷新10秒计时,不闪烁 */
         if (wake_state == WAKE_ON) {
             state_cnt = 0;
             return false;
         }
-        /* 未唤醒: 组合判定 */
+        /* 未唤醒: 直接唤醒 (611 库"你好小镜"为完整词条,无需组合判定) */
         if (wake_state == WAKE_OFF) {
-            switch (top) {
-            case 0:  /* "你好": 记录时间戳,等待后续"小镜" */
-                hello_tick = frame_cnt;
-                break;
-            case 1:  /* "小镜": 需要组合 */
-                if ((hello_tick >= 0) &&
-                    (frame_cnt - hello_tick <= WAKE_HELLO_WIN_FRAMES)) {
-                    /* "你好"+"小镜" 组合唤醒 (缺一不可) */
-                    wakeup_start();
-                } else if ((xiaojing_tick >= 0) &&
-                           (frame_cnt - xiaojing_tick <= WAKE_XJ2_WIN_FRAMES)) {
-                    /* "小镜"+"小镜" 连续两次组合唤醒
-                     * (识别器把"小镜小镜"解析为两次"小镜"的情况) */
-                    wakeup_start();
-                }
-                xiaojing_tick = frame_cnt;
-                break;
-            case 2:  /* "小镜小镜" 独立词条: 直接唤醒 */
-                wakeup_start();
-                break;
-            default:
-                break;
-            }
+            wakeup_start();
         }
         return false;                /* 唤醒词不执行命令 */
     }
 
-    /* 命令词 (3-27): 仅唤醒状态可执行; 唤醒状态下每识别到一条
+    /* 命令词 (2-26): 仅唤醒状态可执行; 唤醒状态下每识别到一条
      * 指令都刷新10秒计时,连续10秒无任何词才退出唤醒 */
     if (wake_state == WAKE_ON) {
         state_cnt = 0;
@@ -113,8 +85,6 @@ bool wake_ctrl_process(int16_t top)
 
 void wake_ctrl_loop(void)
 {
-    frame_cnt++;                     /* 全局帧计数,时间戳基准 */
-
     switch (wake_state) {
     case WAKE_OFF:
         break;
@@ -137,8 +107,6 @@ void wake_ctrl_loop(void)
         if (state_cnt >= WAKE_HOLD_FRAMES) {
             wake_state = WAKE_OFF;
             red_led_write(false);
-            hello_tick = -1;
-            xiaojing_tick = -1;
             state_cnt = 0;
         } else {
             state_cnt++;

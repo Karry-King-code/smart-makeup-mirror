@@ -50,7 +50,7 @@
 			<Add library="libplatform" />
 			<Add library="libcodecs" />
 			<Add library="libdrivers" />
-			<Add library="../../platform/modules/zbit_kws/libkws_AB169_548_180k_V3.1.0_cn_wd28_108_83e389a_20260812_103147.a" />
+			<Add library="../../platform/modules/zbit_kws/libkws_AB169_611_180k_V3.1.0_cn_wd28_108_83e389a_20260813_135455.a" />
 			<Add library="libc" />
 			<Add library="libgcc" />
 			<Add directory="../../platform/libs" />
