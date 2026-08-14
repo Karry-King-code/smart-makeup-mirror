@@ -8,12 +8,11 @@
  *   短按 : 循环切色（关灯→白光L1→黄光L2→白黄L1+L2→关灯，继承亮度；关灯档≠关机）
  *   长按 : 连续调光（按住1.2s触发；100↔20 每帧2%约2秒走完；到边界闪烁；
  *          再次长按反向；松手停当前亮度）
- * 接线: 一根线从 VBAT 引出模拟触摸高电平；碰 VBAT=按下，悬空/碰GND=未按。
- * 产品板移植：只需改 KEY_IO / KEY_IO_MASK
- * ============================================================ */
+ * 接线: 一根线插在 PA4/5 (pin5), 线的另一端悬空, 碰 VBAT=按下(高电平),
+ *       悬空/碰GND=未按(内部强下拉)。
+ * (2026-08-14: 触摸按键换 PA4/5——蓝灯已挪到 PA10/11(pin1), PA4/5 空出) */
 
-#define KEY_IO              IO_PA1
-#define KEY_IO_MASK         BIT(KEY_IO - 1)
+#define KEY_IO_MASK         (BIT(IO_PA4 - 1) | BIT(IO_PA5 - 1))   /* PA4/5 同脚(pin5) */
 
 #define KEY_DEBOUNCE_CNT    2        /* 连续2帧同电平防抖 */
 
@@ -54,7 +53,7 @@ static void key_io_init(void)
     /* 纯GPIO数字输入 + 内部强下拉(10K) + 关闭所有上拉:
      * 不摸/碰GND = 低(未按), VBAT模拟触摸高电平 = 按下。
      * 关键: 必须清 GPIOAPU/GPIOAPU500K, 否则复位后上拉残留会让
-     * 悬空的 PA1 读高, 碰GND经人体电容就误触发("碰GND有效果") */
+     * 悬空的 PA4/5 读高, 碰GND经人体电容就误触发("碰GND有效果") */
     GPIOAFEN    &= ~KEY_IO_MASK;   /* 关复用 */
     GPIOADE     |=  KEY_IO_MASK;   /* 数字使能 */
     GPIOAPU     &= ~KEY_IO_MASK;   /* 关普通上拉(10K) */
@@ -123,7 +122,7 @@ void key_ctrl_loop(void)
     if (raw != key_raw) {
         key_raw = raw;
         key_deb_cnt = 0;
-        my_printf("PA1=%u\n", (u32)raw);   /* 原始电平变化即打印: 定位极性/接线 */
+        my_printf("KEY_IO=%u\n", (u32)raw);   /* 原始电平变化即打印: 定位极性/接线 */
     } else if (key_deb_cnt < KEY_DEBOUNCE_CNT) {
         key_deb_cnt++;
         if (key_deb_cnt >= KEY_DEBOUNCE_CNT) {
@@ -216,7 +215,7 @@ void key_ctrl_loop(void)
             }
         } else {
             /* 松开防抖: 连续5帧低电平才退出长按, 防止手摸抖动把长按打断
-             * (否则长按中PA1掉0一帧就退出→重判成双击/短按) */
+             * (否则长按中 KEY 掉0一帧就退出→重判成双击/短按) */
             release_cnt++;
             if (release_cnt >= KEY_LONG_RELEASE_CNT) {
                 release_cnt = 0;

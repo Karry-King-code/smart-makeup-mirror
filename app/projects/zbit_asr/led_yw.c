@@ -5,15 +5,16 @@
 
 // ============================================================
 // 旧板（测试板）LED 定义
-//   PA4 (J11) → 蓝灯   = 暖色光
-//   PA7 (J9)  → 绿灯   = 白色光
+//   PA10/11 (pin1) → 蓝灯 = 暖色光（原 PA4，2026-08-14 蓝灯挪到
+//                  pin1 红灯脚；红灯已拔, PA4/5 让给触摸按键）
+//   PA7 (pin4)     → 绿灯 = 白色光
 //   暖色+白色 = 自然光
 // ============================================================
 
 #define LED_FLASH_TIMES     240
 
-#define LED_BLUE            IO_PA4   // 蓝灯 / 暖色
-#define LED_GREEN           IO_PA7   // 绿灯 / 白色
+#define LED_BLUE            IO_PA10  // 蓝灯 / 暖色 (pin1, PA10/11同脚)
+#define LED_GREEN           IO_PA7   // 绿灯 / 白色 (pin4, PA7/8同脚)
 
 #define BLUE_CH             0        // timer_pwm_init 第1路
 #define GREEN_CH            1        // timer_pwm_init 第2路
@@ -273,9 +274,8 @@ static void led_clear_timer(void)
 void led_ctrl_init(void)
 {
     /* 保留开灯默认参数(唤醒后"打开灯光"用),但初始状态为灭:
-     * 烧录上电后蓝绿灯全灭,只有唤醒成功后才能通过命令点亮 */
-    power_on = true;    /* 临时: 按键暂挂期间默认开机, 语音全通(验证唤醒快闪);
-                         * 换 PA10/11 触摸按键后改回 false(双击开机) */
+     * 烧录上电后蓝绿灯全灭, 双击触摸按键开机后才能通过命令点亮 */
+    power_on = false;    /* 默认关机: 双击触摸按键开机(白光+100%) */
     led_apply_poweron_default(&led_handle);
     led_handle.on = false;
     led_tick = 0;
@@ -288,12 +288,11 @@ void led_ctrl_init(void)
     GPIOADRV |= BIT(LED_GREEN - 1);
 
     led_update(&led_handle);
-    my_printf("led_init: BLUE=PA4 GREEN=PA7\n");
+    my_printf("led_init: BLUE=PA10 GREEN=PA7\n");
 
-    /* 触摸按键初始化(PA1 输入+强下拉)
-     * 暂挂: PA1/2/3=SOP8同脚=调试串口TX(打印/烧录), 读到的全是串口电平,
-     * 不可做按键输入(2026-08-14), 待换 PA10/11 后启用 */
-    // key_ctrl_init();
+    /* 触摸按键初始化(PA4/5 输入+强下拉):
+     * 蓝灯已挪到 PA10/11, PA4/5 让给触摸按键(2026-08-14) */
+    key_ctrl_init();
 }
 
 int led_ctrl(uint16_t cmd)
@@ -639,7 +638,9 @@ int led_key_dim_step(int dir)
         }
     }
     led_handle.brightness_val = next;
-    return led_apply_current_val(&led_handle);
+    led_apply_current_val(&led_handle);   /* 应用亮度(返回值无关) */
+    return 1;                              /* 正常步进: 未到边界, 返回1继续调光
+                                            * (0 专留给"到边界"让状态机停) */
 }
 
 bool led_key_dim_at_max(void)
@@ -686,8 +687,8 @@ void led_loop(void)
     static led_timer_status led_status_last = LED_TIMER_DEFAULT;
 
     /* 按键轮询必须放在提前返回之前: 关机/关灯档也要检测双击开机
-     * 暂挂: PA1/2/3=串口TX 不可作按键(2026-08-14), 待换 PA10/11 后恢复 */
-    // key_ctrl_loop();
+     * (2026-08-14 触摸按键换 PA4/5: 蓝灯挪 PA10/11 后 PA4/5 空出) */
+    key_ctrl_loop();
 
     if (!led_handle.on) {
         if (led_status != LED_TIMER_DEFAULT) {
