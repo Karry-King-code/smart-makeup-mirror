@@ -285,6 +285,10 @@
 		<Unit filename="wake_ctrl.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="key_ctrl.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="key_ctrl.h" />
 		<Unit filename="led_ctrl.h" />
 		<Unit filename="led_yw.c">
 			<Option compilerVar="CC" />

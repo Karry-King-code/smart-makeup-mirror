@@ -1,5 +1,7 @@
 #include "include.h"
 #include "led_ctrl.h"
+#include "key_ctrl.h"
+#include "wake_ctrl.h"
 
 // ============================================================
 // 旧板（测试板）LED 定义
@@ -62,6 +64,7 @@ typedef enum {
 static led_timer_status led_status = LED_TIMER_DEFAULT;
 volatile bool time_set_flag = false;
 static led_handle_t led_handle = {0};
+static bool power_on = false;              /* 电源状态: 双击开机/关机 */
 
 int led_tick = 0;
 static u16 beat_step = 0;          /* 音乐律动步进计数（led_loop 每调用一次推进一步） */
@@ -104,6 +107,22 @@ static int led_update(led_handle_t *handle)
     }
 
     handle->brightness_val = brightness_level_arr[handle->brightness_level];
+    if (handle->on) {
+        pwm_apply_color(handle, handle->brightness_val);
+    } else {
+        pwm_apply_color(handle, 0);
+    }
+    return 0;
+}
+
+/* 直接按当前连续亮度值刷新PWM(不重算档位)。
+ * 供触摸按键连续调光/切色继承连续亮度用, 避免 led_update 把
+ * 连续调光后的 brightness_val 重新算回档位值 */
+static int led_apply_current_val(led_handle_t *handle)
+{
+    if (handle == NULL) {
+        return 1;
+    }
     if (handle->on) {
         pwm_apply_color(handle, handle->brightness_val);
     } else {
@@ -255,6 +274,8 @@ void led_ctrl_init(void)
 {
     /* 保留开灯默认参数(唤醒后"打开灯光"用),但初始状态为灭:
      * 烧录上电后蓝绿灯全灭,只有唤醒成功后才能通过命令点亮 */
+    power_on = true;    /* 临时: 按键暂挂期间默认开机, 语音全通(验证唤醒快闪);
+                         * 换 PA10/11 触摸按键后改回 false(双击开机) */
     led_apply_poweron_default(&led_handle);
     led_handle.on = false;
     led_tick = 0;
@@ -268,6 +289,11 @@ void led_ctrl_init(void)
 
     led_update(&led_handle);
     my_printf("led_init: BLUE=PA4 GREEN=PA7\n");
+
+    /* 触摸按键初始化(PA1 输入+强下拉)
+     * 暂挂: PA1/2/3=SOP8同脚=调试串口TX(打印/烧录), 读到的全是串口电平,
+     * 不可做按键输入(2026-08-14), 待换 PA10/11 后启用 */
+    // key_ctrl_init();
 }
 
 int led_ctrl(uint16_t cmd)
@@ -527,9 +553,141 @@ int led_ctrl_466_old(uint16_t cmd)
 }
 #endif
 
+/* ============================================================
+ * 触摸按键 LED 接口 (key_ctrl 调用)
+ * ============================================================ */
+
+void led_key_power_on(void)
+{
+    /* 双击开机: 固定白光+100%(每次开机重置, 不记忆上次亮度) */
+    power_on = true;
+    led_apply_poweron_default(&led_handle);
+    led_handle.on = true;
+    led_update(&led_handle);
+    my_printf("KEY: power ON (white 100%%)\n");
+}
+
+void led_key_power_off(void)
+{
+    /* 双击关机: 全灭 + 唤醒禁用(强制退出唤醒状态, 红灯灭) */
+    power_on = false;
+    led_yw_off(&led_handle);
+    led_clear_timer();
+    wake_ctrl_shutdown();
+    my_printf("KEY: power OFF\n");
+}
+
+void led_key_power_toggle(void)
+{
+    if (power_on) {
+        led_key_power_off();
+    } else {
+        led_key_power_on();
+    }
+}
+
+bool led_power_is_on(void)
+{
+    return power_on;
+}
+
+void led_key_cycle_color(void)
+{
+    /* 短按循环: 关灯→白光L1→黄光L2→白黄L1+L2→关灯 (继承当前连续亮度)
+     * 关灯档仅灭灯, 设备仍开机, 唤醒词仍可用 */
+    if (!power_on) {
+        return;                      /* 关机状态按键无反应 */
+    }
+    if (!led_handle.on) {
+        led_handle.on = true;                       /* 关灯档→白光 */
+        led_handle.color_index = COLOR_COOL;
+    } else if (led_handle.color_index == COLOR_COOL) {
+        led_handle.color_index = COLOR_WARM;        /* 白→黄 */
+    } else if (led_handle.color_index == COLOR_WARM) {
+        led_handle.color_index = COLOR_NATURAL;     /* 黄→白黄 */
+    } else {
+        led_handle.on = false;                      /* 白黄→关灯档 */
+    }
+    led_apply_current_val(&led_handle);             /* 继承连续亮度, 不重算档位 */
+}
+
+/* 连续调光参数: 100%↔20%, 每帧步进2%, 约2秒走完全程 */
+#define KEY_DIM_MIN_PERCENT   20
+#define KEY_DIM_MAX_PERCENT   100
+#define KEY_DIM_STEP_PERCENT  2
+
+int led_key_dim_step(int dir)
+{
+    /* 连续平滑调光: 每帧步进2%, 100%↔20%; 到边界闪烁一下并返回0 */
+    int next;
+    if (!power_on || !led_handle.on) {
+        return 1;                    /* 关机/关灯档不调光 */
+    }
+    if (dir > 0) {
+        next = led_handle.brightness_val + KEY_DIM_STEP_PERCENT;
+        if (next >= KEY_DIM_MAX_PERCENT) {
+            led_handle.brightness_val = KEY_DIM_MAX_PERCENT;
+            led_limit_flash(&led_handle);   /* 到100%: 闪烁提示 */
+            return 0;                       /* 到边界, 本次长按停止 */
+        }
+    } else {
+        next = led_handle.brightness_val - KEY_DIM_STEP_PERCENT;
+        if (next <= KEY_DIM_MIN_PERCENT) {
+            led_handle.brightness_val = KEY_DIM_MIN_PERCENT;
+            led_limit_flash(&led_handle);   /* 到20%: 闪烁提示 */
+            return 0;
+        }
+    }
+    led_handle.brightness_val = next;
+    return led_apply_current_val(&led_handle);
+}
+
+bool led_key_dim_at_max(void)
+{
+    return led_handle.brightness_val >= KEY_DIM_MAX_PERCENT;
+}
+
+bool led_key_dim_at_min(void)
+{
+    return led_handle.brightness_val <= KEY_DIM_MIN_PERCENT;
+}
+
+bool led_key_dim_enabled(void)
+{
+    return power_on && led_handle.on;
+}
+
+/* 唤醒提示(替代红灯, 2026-08-14): 蓝绿(L1/L2)两路同时快闪,
+ * 由 wake_ctrl 状态机控制节奏(亮-灭-亮-灭);
+ * 直接驱动 PWM 通道强制亮灭——绕过 pwm_apply_color 的
+ * "关灯状态不亮"保护(否则灯灭时唤醒闪的全程是灭, 看不到提示) */
+void led_key_wake_hint(bool on)
+{
+    if (on) {
+        set_timer_pwm_duty(BLUE_CH, led_handle.brightness_val);
+        set_timer_pwm_duty(GREEN_CH, led_handle.brightness_val);
+    } else {
+        set_timer_pwm_duty(BLUE_CH, 0);
+        set_timer_pwm_duty(GREEN_CH, 0);
+    }
+}
+
+void led_key_wake_restore(void)
+{
+    if (led_handle.on) {
+        pwm_apply_color(&led_handle, led_handle.brightness_val);
+    } else {
+        pwm_apply_color(&led_handle, 0);
+    }
+}
+
 void led_loop(void)
 {
     static led_timer_status led_status_last = LED_TIMER_DEFAULT;
+
+    /* 按键轮询必须放在提前返回之前: 关机/关灯档也要检测双击开机
+     * 暂挂: PA1/2/3=串口TX 不可作按键(2026-08-14), 待换 PA10/11 后恢复 */
+    // key_ctrl_loop();
 
     if (!led_handle.on) {
         if (led_status != LED_TIMER_DEFAULT) {

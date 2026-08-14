@@ -1,11 +1,14 @@
 #include "include.h"
 #include "wake_ctrl.h"
+#include "led_ctrl.h"
 
 /* ============================================================
  * 唤醒状态机
- *   WAKE_OFF   : 未唤醒,红灯灭,命令词不执行
- *   WAKE_FLASH : 唤醒成功,红灯闪烁两下(亮灭亮灭)
- *   WAKE_ON    : 唤醒保持,红灯常亮,10秒超时退出
+ *   WAKE_OFF   : 未唤醒,命令词不执行
+ *   WAKE_FLASH : 唤醒成功,主灯(L1/L2)同时快闪两下
+ *   WAKE_ON    : 唤醒保持,10秒超时退出
+ * (2026-08-14 红灯移除: PA10/11 让给触摸按键,
+ *  唤醒提示改为主灯蓝绿快闪2下, 效果与红灯一致)
  * ============================================================ */
 typedef enum {
     WAKE_OFF = 0,
@@ -16,34 +19,12 @@ typedef enum {
 static wake_state_t wake_state = WAKE_OFF;
 static int16_t state_cnt = 0;        /* 当前状态帧计数(每帧约48ms) */
 
-/* ---------------- 红灯 GPIO ---------------- */
-
-static void red_led_write(bool on)
-{
-    /* 极性宏: RED_LED_ON_LEVEL=0 低电平点亮; =1 高电平点亮 */
-    if (on == RED_LED_ON_LEVEL) {
-        GPIOASET = RED_LED_IO_MASK;
-    } else {
-        GPIOACLR = RED_LED_IO_MASK;
-    }
-}
-
-static void red_led_init(void)
-{
-    /* 本芯片寄存器语义: GPIOADE=数字功能使能(须置1),
-     * GPIOADIR: 1=输入, 0=输出; GPIOAFEN=外设功能复用(纯GPIO须清零) */
-    GPIOAFEN &= ~RED_LED_IO_MASK;    /* 关闭外设功能复用 */
-    GPIOADE  |= RED_LED_IO_MASK;     /* 使能数字功能 */
-    GPIOADIR &= ~RED_LED_IO_MASK;    /* 方向=输出 */
-    red_led_write(false);            /* 初始灭 */
-}
-
 /* ---------------- 唤醒触发 ---------------- */
 
 static void wakeup_start(void)
 {
     if (wake_state == WAKE_OFF) {
-        wake_state = WAKE_FLASH;     /* 红灯闪烁两下 */
+        wake_state = WAKE_FLASH;     /* 主灯快闪两下 */
         state_cnt = 0;
     }
     /* WAKE_ON 状态下由调用方刷新计时,不重新闪烁 */
@@ -55,11 +36,15 @@ void wake_ctrl_init(void)
 {
     wake_state = WAKE_OFF;
     state_cnt = 0;
-    red_led_init();
 }
 
 bool wake_ctrl_process(int16_t top)
 {
+    /* 电源门控: 双击关机后唤醒词/命令词全部无效(不唤醒不执行) */
+    if (!led_power_is_on()) {
+        return false;
+    }
+
     /* 唤醒词 (0=你好小镜, 1=小镜小镜) */
     if (top >= 0 && top <= 1) {
         /* 唤醒保持中: 保持唤醒,刷新10秒计时,不闪烁 */
@@ -92,21 +77,20 @@ void wake_ctrl_loop(void)
     case WAKE_FLASH:
         /* 闪烁两下: 亮-灭-亮-灭, 每个半周期 WAKE_FLASH_HALF_FRAMES 帧 */
         if (state_cnt >= (WAKE_FLASH_HALF_FRAMES * 4)) {
-            wake_state = WAKE_ON;    /* 闪烁完成,红灯常亮 */
-            red_led_write(true);
+            wake_state = WAKE_ON;    /* 闪烁完成,恢复主灯原状态 */
+            led_key_wake_restore();
             state_cnt = 0;
         } else {
             int half = state_cnt / WAKE_FLASH_HALF_FRAMES;
-            red_led_write((half % 2) == 0);   /* 亮-灭-亮-灭 */
+            led_key_wake_hint((half % 2) == 0);   /* 亮-灭-亮-灭 */
             state_cnt++;
         }
         break;
 
     case WAKE_ON:
-        /* 10秒保持: 无任何词刷新则超时熄灭 */
+        /* 10秒保持: 无任何词刷新则超时退出(主灯不受影响) */
         if (state_cnt >= WAKE_HOLD_FRAMES) {
             wake_state = WAKE_OFF;
-            red_led_write(false);
             state_cnt = 0;
         } else {
             state_cnt++;
@@ -116,4 +100,11 @@ void wake_ctrl_loop(void)
     default:
         break;
     }
+}
+
+void wake_ctrl_shutdown(void)
+{
+    /* 双击关机时调用: 强制退出唤醒状态 (主灯由 led_key_power_off 全灭) */
+    wake_state = WAKE_OFF;
+    state_cnt = 0;
 }
